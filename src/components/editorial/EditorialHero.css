@@ -1,3 +1,4 @@
+
 /* =========================================================
    SOMALI HEAVEN — Creative Full-Bleed Cinematic Ocean Hero
    Theme: Immersive Edge-to-Edge Coastal Background Photography
@@ -11,7 +12,7 @@
 .hero-cinema {
   position: relative;
   width: 100%;
-  min-height: 100svh;
+  min-height: clamp(540px, 72vh, 680px);
   display: flex;
   flex-direction: column;
   justify-content: center;
@@ -19,7 +20,7 @@
   background: #071B2B;
   color: #ffffff;
   padding-top: calc(var(--header-h, 72px) + 24px);
-  padding-bottom: 140px;
+  padding-bottom: clamp(72px, 10vh, 96px);
   border-radius: 0;
   margin: 0;
 }
@@ -797,9 +798,9 @@
 
 @media (max-width: 768px) {
   .hero-cinema {
-    padding-top: calc(var(--header-h, 72px) + 24px);
-    padding-bottom: 48px;
-    min-height: 100svh;
+    padding-top: calc(var(--header-h, 72px) + 20px);
+    padding-bottom: 36px;
+    min-height: auto;
     border-radius: 0;
   }
 
