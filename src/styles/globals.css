@@ -890,6 +890,16 @@ h1, h2, h3, h4, h5, h6 {
   color: var(--color-text);
 }
 
+:root {
+  --header-h: 72px;
+}
+
+@media (min-width: 1024px) {
+  :root {
+    --header-h: 88px;
+  }
+}
+
 /* =========================================================
    16. Focus Visible & Reduced Motion (WCAG 2.2 AA)
    ========================================================= */

@@ -9,69 +9,76 @@
 
 .travel-header {
   position: fixed;
-  top: 0;
-  left: 0;
-  right: 0;
+  inset: 0 0 auto 0;
   width: 100%;
-  height: 76px;
+  height: var(--header-h);
   z-index: 100;
   display: flex;
   align-items: center;
   font-family: var(--font-body, 'Plus Jakarta Sans', sans-serif);
-  backdrop-filter: blur(20px) saturate(180%);
-  -webkit-backdrop-filter: blur(20px) saturate(180%);
-  transition: background 0.25s cubic-bezier(0.16, 1, 0.3, 1),
-              border-color 0.25s ease,
-              box-shadow 0.25s ease;
+  transition: background-color 0.25s ease,
+              backdrop-filter 0.25s ease,
+              box-shadow 0.25s ease,
+              border-color 0.25s ease;
 }
 
 /* 1. Header Top State on Homepage (Transparent & floating seamlessly over ocean hero) */
 .travel-header--transparent {
-  background: linear-gradient(to bottom, rgba(7, 27, 43, 0.78) 0%, rgba(7, 27, 43, 0.3) 68%, transparent 100%);
-  backdrop-filter: blur(6px);
-  -webkit-backdrop-filter: blur(6px);
+  background: transparent;
+  backdrop-filter: none;
+  -webkit-backdrop-filter: none;
   border-bottom: none;
   box-shadow: none;
 }
 
-.travel-header--transparent .travel-header__nav-link {
+.travel-header--transparent .travel-header__nav-link,
+.travel-header--scrolled .travel-header__nav-link {
   color: #ffffff;
   text-shadow: 0 1px 3px rgba(7, 27, 43, 0.45);
 }
 
 .travel-header--transparent .travel-header__nav-link:hover,
-.travel-header--transparent .travel-header__nav-link--active {
+.travel-header--transparent .travel-header__nav-link--active,
+.travel-header--scrolled .travel-header__nav-link:hover,
+.travel-header--scrolled .travel-header__nav-link--active {
   color: #24c5e5;
 }
 
-.travel-header--transparent .travel-header__nav-link--active::after {
+.travel-header--transparent .travel-header__nav-link--active::after,
+.travel-header--scrolled .travel-header__nav-link--active::after {
   background: #24c5e5;
   box-shadow: 0 0 10px #24c5e5;
 }
 
-.travel-header--transparent .travel-header__more-btn {
+.travel-header--transparent .travel-header__more-btn,
+.travel-header--scrolled .travel-header__more-btn {
   color: #ffffff;
   text-shadow: 0 1px 3px rgba(7, 27, 43, 0.45);
 }
 
-.travel-header--transparent .travel-header__more-chevron {
+.travel-header--transparent .travel-header__more-chevron,
+.travel-header--scrolled .travel-header__more-chevron {
   color: #d7e2eb;
 }
 
-.travel-header--transparent .travel-header__lang-toggle {
+.travel-header--transparent .travel-header__lang-toggle,
+.travel-header--scrolled .travel-header__lang-toggle {
   color: #d7e2eb;
 }
 
-.travel-header--transparent .travel-header__lang-code--active {
+.travel-header--transparent .travel-header__lang-code--active,
+.travel-header--scrolled .travel-header__lang-code--active {
   color: #ffffff;
   text-shadow: 0 0 6px rgba(255, 255, 255, 0.7);
 }
 
-.travel-header--transparent .travel-header__lang-sep {
+.travel-header--transparent .travel-header__lang-sep,
+.travel-header--scrolled .travel-header__lang-sep {
   color: rgba(215, 226, 235, 0.5);
 }
 
-.travel-header--transparent .travel-header__book-cta {
+.travel-header--transparent .travel-header__book-cta,
+.travel-header--scrolled .travel-header__book-cta {
   background: #008fcb;
   border: 1px solid rgba(36, 197, 229, 0.6);
   color: #ffffff;
@@ -79,35 +86,41 @@
   box-shadow: 0 4px 18px rgba(0, 143, 203, 0.45);
 }
 
-.travel-header--transparent .travel-header__book-cta:hover {
+.travel-header--transparent .travel-header__book-cta:hover,
+.travel-header--scrolled .travel-header__book-cta:hover {
   background: #071b2b;
   border-color: #24c5e5;
   color: #ffffff;
   box-shadow: 0 6px 22px rgba(7, 27, 43, 0.5);
 }
 
-.travel-header--transparent .travel-header__circle-btn {
+.travel-header--transparent .travel-header__circle-btn,
+.travel-header--scrolled .travel-header__circle-btn {
   background: rgba(255, 255, 255, 0.16);
   border-color: rgba(255, 255, 255, 0.35);
   color: #ffffff;
 }
 
-.travel-header--transparent .travel-header__circle-btn:hover {
+.travel-header--transparent .travel-header__circle-btn:hover,
+.travel-header--scrolled .travel-header__circle-btn:hover {
   background: rgba(255, 255, 255, 0.28);
   border-color: #ffffff;
   color: #24c5e5;
 }
 
-.travel-header--transparent .travel-header__signup-btn {
+.travel-header--transparent .travel-header__signup-btn,
+.travel-header--scrolled .travel-header__signup-btn {
   color: #d7e2eb;
   font-weight: 500;
 }
 
-.travel-header--transparent .travel-header__signup-btn:hover {
+.travel-header--transparent .travel-header__signup-btn:hover,
+.travel-header--scrolled .travel-header__signup-btn:hover {
   color: #ffffff;
 }
 
-.travel-header--transparent .travel-header__login-btn {
+.travel-header--transparent .travel-header__login-btn,
+.travel-header--scrolled .travel-header__login-btn {
   background: transparent;
   border: 1px solid rgba(255, 255, 255, 0.38);
   color: #ffffff;
@@ -115,24 +128,26 @@
   font-weight: 600;
 }
 
-.travel-header--transparent .travel-header__login-btn:hover {
+.travel-header--transparent .travel-header__login-btn:hover,
+.travel-header--scrolled .travel-header__login-btn:hover {
   background: rgba(255, 255, 255, 0.18);
   border-color: #ffffff;
   color: #ffffff;
   transform: translateY(-1px);
 }
 
-.travel-header--transparent .travel-header__hamburger-btn {
+.travel-header--transparent .travel-header__hamburger-btn,
+.travel-header--scrolled .travel-header__hamburger-btn {
   color: #ffffff;
 }
 
-/* 2. Header Scrolled State (Solid pure white with delicate shadow) */
+/* 2. Header Scrolled State (Dark translucent glass with soft shadow) */
 .travel-header--scrolled {
-  background: #ffffff;
-  backdrop-filter: blur(24px) saturate(190%);
-  -webkit-backdrop-filter: blur(24px) saturate(190%);
-  border-bottom: 1px solid rgba(0, 0, 0, 0.08);
-  box-shadow: 0 4px 22px rgba(0, 0, 0, 0.06);
+  background: rgba(8, 22, 34, 0.82);
+  backdrop-filter: blur(14px);
+  -webkit-backdrop-filter: blur(14px);
+  border-bottom: 1px solid rgba(255, 255, 255, 0.08);
+  box-shadow: 0 6px 24px rgba(0, 0, 0, 0.25);
 }
 
 /* Auth Buttons Group (Sign up + Log in) */
@@ -252,7 +267,8 @@
               padding 0.25s ease;
 }
 
-.travel-header--transparent .travel-header__brand-logo {
+.travel-header--transparent .travel-header__brand-logo,
+.travel-header--scrolled .travel-header__brand-logo {
   background: rgba(255, 255, 255, 0.94);
   padding: 4px 10px;
   box-shadow: 0 4px 16px rgba(0, 0, 0, 0.22);
@@ -1062,7 +1078,7 @@
 
 @media (max-width: 768px) {
   .travel-header {
-    height: 64px;
+    height: var(--header-h);
   }
 
   .travel-header__inner {
@@ -1097,6 +1113,13 @@
     display: inline-flex !important;
     align-items: center;
     justify-content: center;
+  }
+}
+
+@media (max-width: 640px) {
+  .travel-header__brand-logo {
+    height: 44px;
+    max-width: 165px;
   }
 }
 

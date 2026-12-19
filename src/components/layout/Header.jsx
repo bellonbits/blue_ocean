@@ -117,16 +117,15 @@ export default function Header() {
   const currentPath = stripLangPrefix(location.pathname);
   const isHomePage = currentPath === '/';
 
-  // Transparent hero header over ocean photograph; clean solid header when scrolled past hero
+  // Transparent hero header over ocean photograph; dark translucent glass header after 24px scroll
   useEffect(() => {
     const onScroll = () => {
-      const threshold = isHomePage ? Math.max(360, window.innerHeight * 0.65) : 20;
-      setScrolled(window.scrollY > threshold);
+      setScrolled(window.scrollY > 24);
     };
     window.addEventListener('scroll', onScroll, { passive: true });
     onScroll();
     return () => window.removeEventListener('scroll', onScroll);
-  }, [isHomePage]);
+  }, []);
 
   // Close menus on route change
   useEffect(() => {
