@@ -12,9 +12,9 @@ export default function SpeciesDetailPage() {
 
   useEffect(() => {
     if (species) {
-      document.title = `${species.commonName} (${species.scientificName}) — Somalia Blue Heaven Marine Field Guide`;
+      document.title = `${species.commonName} (${species.scientificName}) — Somali Heaven Marine Field Guide`;
     } else {
-      document.title = 'Species Record — Somalia Blue Heaven Marine Life';
+      document.title = 'Species Record — Somali Heaven Marine Life';
     }
   }, [species]);
 

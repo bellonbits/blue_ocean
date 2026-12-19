@@ -1,8 +1,8 @@
 /* =========================================================
-   SOMALIA BLUE HEAVEN — Luxury Travel Minimal Header
+   SOMALI HEAVEN — Luxury Travel Minimal Header
    Theme: Pure White & Ocean Blue (#ffffff / #0284c7)
    - Background: White (both transparent-top & scrolled states)
-   - Brand: Somalia Blue Heaven Blue Logo
+   - Brand: Somali Heaven Blue Logo
    - Typography: Unified Plus Jakarta Sans font
    - Controls: Sleek en-so switch & circular frosted search button
    ========================================================= */
@@ -229,7 +229,7 @@
   gap: clamp(12px, 1.8vw, 24px);
 }
 
-/* --- Somalia Blue Heaven Brand Logo --- */
+/* --- Somali Heaven Brand Logo --- */
 .travel-header__brand {
   display: inline-flex;
   align-items: center;
@@ -244,6 +244,7 @@
   width: auto;
   max-width: 175px;
   object-fit: contain;
+  border-radius: 8px;
   display: block;
   transition: transform 0.25s cubic-bezier(0.16, 1, 0.3, 1),
               opacity 0.2s ease;

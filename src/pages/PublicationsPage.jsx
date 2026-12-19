@@ -10,7 +10,7 @@ export default function PublicationsPage() {
   const [isLoading, setIsLoading] = useState(true);
 
   useEffect(() => {
-    document.title = 'Publications — Somalia Blue Heaven';
+    document.title = 'Publications — Somali Heaven';
     window.scrollTo(0, 0);
   }, []);
 
@@ -31,7 +31,7 @@ export default function PublicationsPage() {
           <span className="label-text">Research</span>
           <h1 className="static-page__title">Publications</h1>
           <p className="static-page__subtitle">
-            Research findings Somalia Blue Heaven has published from work along Somalia's coast.
+            Research findings Somali Heaven has published from work along Somalia's coast.
           </p>
         </div>
 

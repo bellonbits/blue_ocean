@@ -16,8 +16,8 @@ export default function ConservationProjectsPage() {
 
   useEffect(() => {
     document.title = isSomali
-      ? 'Mashaariicda Ilaalinta Badda — Somalia Blue Heaven'
-      : 'Conservation Projects — Somalia Blue Heaven';
+      ? 'Mashaariicda Ilaalinta Badda — Somali Heaven'
+      : 'Conservation Projects — Somali Heaven';
     window.scrollTo(0, 0);
   }, [isSomali]);
 

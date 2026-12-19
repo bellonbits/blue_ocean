@@ -13,13 +13,13 @@ export default function GetInvolvedPage() {
 
   useEffect(() => {
     document.title = isSomali
-      ? 'Ka Qayb Qaado — Somalia Blue Heaven'
-      : 'Get Involved & Volunteer — Somalia Blue Heaven';
+      ? 'Ka Qayb Qaado — Somali Heaven'
+      : 'Get Involved & Volunteer — Somali Heaven';
     window.scrollTo(0, 0);
   }, [isSomali]);
 
   return (
-    <main id="main-content" aria-label="Get Involved with Somalia Blue Heaven">
+    <main id="main-content" aria-label="Get Involved with Somali Heaven">
       <PageHero
         pageId="get-involved"
         image="/images/img_04.webp"

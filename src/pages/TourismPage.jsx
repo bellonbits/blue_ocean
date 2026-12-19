@@ -75,8 +75,8 @@ export default function TourismPage() {
 
   useEffect(() => {
     document.title = isSomali
-      ? 'Dalxiiska Xeebaha Soomaaliya — Somalia Blue Heaven'
-      : 'Coastal Tourism — Somalia Blue Heaven';
+      ? 'Dalxiiska Xeebaha Soomaaliya — Somali Heaven'
+      : 'Coastal Tourism — Somali Heaven';
     window.scrollTo(0, 0);
   }, [isSomali]);
 
@@ -324,13 +324,13 @@ export default function TourismPage() {
         }}
       />
 
-      {/* 2. About Somalia Blue Heaven (2-Column Card Section) */}
-      <section className="portal-card-section" aria-label="About Somalia Blue Heaven Tourism">
+      {/* 2. About Somali Heaven (2-Column Card Section) */}
+      <section className="portal-card-section" aria-label="About Somali Heaven Tourism">
         <div className="portal-about-grid">
           {/* Left: Narrative + 3 Bullet Points with Circular Icons */}
           <div className="portal-about__narrative">
             <span className="portal-section-tag">
-              {isSomali ? 'NAGU SAABSAN' : 'ABOUT SOMALIA BLUE HEAVEN'}
+              {isSomali ? 'NAGU SAABSAN' : 'ABOUT SOMALI HEAVEN'}
             </span>
             <h2 className="portal-section-title">
               {isSomali
@@ -340,7 +340,7 @@ export default function TourismPage() {
             <p className="portal-about__body">
               {isSomali
                 ? 'Soomaaliya waxay leedahay 3,330 km oo xeeb ah oo isugu jirta Gacanka Cadmeed iyo Badweynta Hindiya. Waa dhul hodan ku ah noolaha badda, dhagaxleyda qadiimiga ah, iyo magaalooyinka taariikhiga ah ee kumanaanka sano ahaa albaabbada ganacsiga caalamka.'
-                : 'With 3,330 kilometres of ocean front meeting the Indian Ocean and the Gulf of Aden, Somalia holds mainland Africa’s longest and most biodiverse coastline. Somalia Blue Heaven is dedicated to ethical coastal exploration, marine science, and protecting our marine paradise.'}
+                : 'With 3,330 kilometres of ocean front meeting the Indian Ocean and the Gulf of Aden, Somalia holds mainland Africa’s longest and most biodiverse coastline. Somali Heaven is dedicated to ethical coastal exploration, marine science, and protecting our marine paradise.'}
             </p>
 
             <div className="portal-about__features">
@@ -605,15 +605,15 @@ export default function TourismPage() {
         </div>
       </section>
 
-      {/* 7. #BlueHeavenSomalia Visual Photo Collage */}
+      {/* 7. #SomaliHeavenSomalia Visual Photo Collage */}
       <section className="portal-card-section" aria-label="Visual Ocean Diaries">
         <div className="portal-section-header">
           <span className="portal-section-tag">
             <Camera size={13} style={{ display: 'inline', marginRight: 4 }} />
-            #BlueHeavenSomalia
+            #SomaliHeavenSomalia
           </span>
           <h2 className="portal-section-title">
-            {isSomali ? 'Xusuusaha Muuqaalka Xeebaha' : '#BlueHeavenDiaries'}
+            {isSomali ? 'Xusuusaha Muuqaalka Xeebaha' : '#SomaliHeavenDiaries'}
           </h2>
           <p className="portal-section-subtitle">
             {isSomali
@@ -660,7 +660,7 @@ export default function TourismPage() {
             <h2 className="portal-cta__title">
               {isSomali
                 ? 'Diyaar Ma U Tahay Sahaminta Badda Soomaaliya?'
-                : 'Ready to Discover Somalia Blue Heaven?'}
+                : 'Ready to Discover Somali Heaven?'}
             </h2>
             <p className="portal-cta__subtitle">
               {isSomali

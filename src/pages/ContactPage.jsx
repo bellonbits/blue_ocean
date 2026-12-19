@@ -163,12 +163,12 @@ export default function ContactPage({ defaultBooking = false }) {
   useEffect(() => {
     if (activeTab === 'booking') {
       document.title = isSomali
-        ? 'Qorshee Safarkaaga Badda — Somalia Blue Heaven'
-        : 'Plan Your Ocean Experience — Somalia Blue Heaven';
+        ? 'Qorshee Safarkaaga Badda — Somali Heaven'
+        : 'Plan Your Ocean Experience — Somali Heaven';
     } else {
       document.title = isSomali
-        ? 'Nala Soo Xiriir & Hawlgallada Badda — Somalia Blue Heaven'
-        : 'Contact & Maritime Operations — Somalia Blue Heaven';
+        ? 'Nala Soo Xiriir & Hawlgallada Badda — Somali Heaven'
+        : 'Contact & Maritime Operations — Somali Heaven';
     }
   }, [activeTab, isSomali]);
 
@@ -184,7 +184,7 @@ export default function ContactPage({ defaultBooking = false }) {
     setBookingStatus('submitting');
 
     const structuredMessage = [
-      `=== SOMALIA BLUE HEAVEN — TRIP BOOKING ENQUIRY ===`,
+      `=== SOMALI HEAVEN — TRIP BOOKING ENQUIRY ===`,
       `• Coastal Haven / Destination: ${bookingData.destination}`,
       `• Ocean Activity / Experience: ${bookingData.experience}`,
       `• Preferred Travel Date: ${bookingData.date || 'Flexible / To be advised'}`,
@@ -251,8 +251,8 @@ export default function ContactPage({ defaultBooking = false }) {
 
   const whatsappInquiryUrl = `https://wa.me/252907790000?text=${encodeURIComponent(
     isSomali
-      ? `Asc Somalia Blue Heaven, waxaan doonayaa inaan wax ka weydiiyo safarka badda ee ${bookingData.destination}.`
-      : `Hello Somalia Blue Heaven, I would like to inquire about booking an ocean experience at ${bookingData.destination}.`
+      ? `Asc Somali Heaven, waxaan doonayaa inaan wax ka weydiiyo safarka badda ee ${bookingData.destination}.`
+      : `Hello Somali Heaven, I would like to inquire about booking an ocean experience at ${bookingData.destination}.`
   )}`;
 
   const featuredBases = [
@@ -260,7 +260,7 @@ export default function ContactPage({ defaultBooking = false }) {
       tag: isSomali ? 'XARUNTA GUUD' : 'NORTHERN HEADQUARTERS',
       title: isSomali ? 'Xarunta Boosaaso ee Gacanka Cadmeed' : 'Bosaso Primary Marine Research Center',
       desc: isSomali
-        ? 'Xarunta ugu weyn ee Somalia Blue Heaven ee Puntland oo ay ku yaallaan shaybaarrada badda, xannaanada shacaabka, iyo xafiiska maamulka sare.'
+        ? 'Xarunta ugu weyn ee Somali Heaven ee Puntland oo ay ku yaallaan shaybaarrada badda, xannaanada shacaabka, iyo xafiiska maamulka sare.'
         : 'Northern operational base managing Gulf of Aden telemetry arrays, wet laboratories, dive operations, and community fisheries coordination.',
       link: '/explore-the-coast/bosaso',
       image: '/images/img_02.webp',
@@ -520,7 +520,7 @@ export default function ContactPage({ defaultBooking = false }) {
                   </h3>
                   <p className="booking-success-desc">
                     {isSomali
-                      ? `Waad ku mahadsan tahay ${bookingData.name || 'dalxiise'}. Kooxda Somalia Blue Heaven waxay hubin doontaa xaaladda badda iyo doonyaha, waxayna kuula soo xiriiri doontaa qorshe dhamaystiran 24 saac gudahood.`
+                      ? `Waad ku mahadsan tahay ${bookingData.name || 'dalxiise'}. Kooxda Somali Heaven waxay hubin doontaa xaaladda badda iyo doonyaha, waxayna kuula soo xiriiri doontaa qorshe dhamaystiran 24 saac gudahood.`
                       : `Thank you, ${bookingData.name || 'valued traveler'}! Our marine expedition desk will review vessel availability and tidal windows for ${bookingData.destination}, and send your custom itinerary within 24 hours.`}
                   </p>
 
@@ -923,7 +923,7 @@ export default function ContactPage({ defaultBooking = false }) {
                 <div className="booking-trust-card__header">
                   <ShieldCheck size={22} className="booking-trust-card__icon" />
                   <h4 className="booking-trust-card__title">
-                    {isSomali ? 'Damaanad-qaadka Blue Heaven' : 'Why Travel with Somalia Blue Heaven?'}
+                    {isSomali ? 'Damaanad-qaadka Blue Heaven' : 'Why Travel with Somali Heaven?'}
                   </h4>
                 </div>
                 <ul className="booking-trust-list">
@@ -1077,8 +1077,8 @@ export default function ContactPage({ defaultBooking = false }) {
                   </h4>
                   <p style={{ color: '#475569', fontSize: '0.92rem', maxWidth: 360, margin: '0 auto 20px auto', lineHeight: 1.6 }}>
                     {isSomali
-                      ? 'Waad ku mahadsan tahay nala soo xiriirkaaga. Kooxda Somalia Blue Heaven waxay kula soo xiriiri doontaa sida ugu dhakhsaha badan.'
-                      : 'Thank you for connecting with Somalia Blue Heaven. Our marine operations team will review your message and reply promptly.'}
+                      ? 'Waad ku mahadsan tahay nala soo xiriirkaaga. Kooxda Somali Heaven waxay kula soo xiriiri doontaa sida ugu dhakhsaha badan.'
+                      : 'Thank you for connecting with Somali Heaven. Our marine operations team will review your message and reply promptly.'}
                   </p>
                   <button
                     type="button"
@@ -1351,7 +1351,7 @@ export default function ContactPage({ defaultBooking = false }) {
             {isSomali ? 'WADA-SHAQEYNTA' : 'PARTNERSHIPS'}
           </span>
           <h2 className="portal-section-title">
-            {isSomali ? 'Sida Loola Shaqeeyo Somalia Blue Heaven' : 'Ways to Collaborate & Engage'}
+            {isSomali ? 'Sida Loola Shaqeeyo Somali Heaven' : 'Ways to Collaborate & Engage'}
           </h2>
           <p className="portal-section-subtitle">
             {isSomali
@@ -1437,12 +1437,12 @@ export default function ContactPage({ defaultBooking = false }) {
         </div>
       </section>
 
-      {/* 7. #BlueHeavenNetwork Visual Photo Collage */}
+      {/* 7. #SomaliHeavenNetwork Visual Photo Collage */}
       <section className="portal-card-section" aria-label="Visual Network Collage">
         <div className="portal-section-header">
           <span className="portal-section-tag">
             <Camera size={13} style={{ display: 'inline', marginRight: 4 }} />
-            #BlueHeavenNetwork
+            #SomaliHeavenNetwork
           </span>
           <h2 className="portal-section-title">
             {isSomali ? 'Isku-xirka Xeebaha Soomaaliya' : 'Our Coastline, Connected'}

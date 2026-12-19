@@ -14,7 +14,7 @@ export default function ResearchProjectsPage() {
   useScrollReveal();
 
   useEffect(() => {
-    document.title = 'Research Projects — Somalia Blue Heaven';
+    document.title = 'Research Projects — Somali Heaven';
     window.scrollTo(0, 0);
   }, []);
 

@@ -74,7 +74,7 @@ const ALL_DRAWER_LINKS = [
   { path: '/communities', labelEn: 'Coastal Communities', labelSo: 'Bulshooyinka Xeebaha' },
   { path: '/news', labelEn: 'Field Dispatches & News', labelSo: 'Wararka & Xogaha Xeebaha' },
   { path: '/get-involved', labelEn: 'Get Involved & Volunteer', labelSo: 'Ka Qayb Qaado & Tabarruc' },
-  { path: '/about', labelEn: 'About Somalia Blue Heaven', labelSo: 'Nagu Saabsan' },
+  { path: '/about', labelEn: 'About Somali Heaven', labelSo: 'Nagu Saabsan' },
   { path: '/contact', labelEn: 'Contact Operations', labelSo: 'Nala Soo Xiriir' },
 ];
 
@@ -217,15 +217,15 @@ export default function Header() {
         role="banner"
       >
         <div className="travel-header__inner">
-          {/* Somalia Blue Heaven Brand Logo */}
+          {/* Somali Heaven Brand Logo */}
           <Link
             to={localizedPath('/')}
             className="travel-header__brand"
-            aria-label="Somalia Blue Heaven Home"
+            aria-label="Somali Heaven Home"
           >
             <img
-              src={isTransparent ? "/Somalia Blue Heaven Wave Logo White.png" : "/Somalia Blue Heaven Wave Logo Blue.png"}
-              alt="Somalia Blue Heaven"
+              src="/image copy.png"
+              alt="Somali Heaven"
               className="travel-header__brand-logo"
             />
           </Link>
@@ -476,7 +476,7 @@ export default function Header() {
 
       {/* Frosted Glass Search Modal */}
       {searchOpen && (
-        <div className="travel-search-modal" role="dialog" aria-modal="true" aria-label="Search Somalia Blue Heaven">
+        <div className="travel-search-modal" role="dialog" aria-modal="true" aria-label="Search Somali Heaven">
           <div className="travel-search-modal__backdrop" onClick={() => setSearchOpen(false)} />
           <div className="travel-search-modal__card">
             <div className="travel-search-modal__top">
@@ -545,11 +545,11 @@ export default function Header() {
               to={localizedPath('/')}
               className="travel-header__brand"
               onClick={() => setMobileOpen(false)}
-              aria-label="Somalia Blue Heaven Home"
+              aria-label="Somali Heaven Home"
             >
               <img
-                src="/Somalia Blue Heaven Wave Logo Blue.png"
-                alt="Somalia Blue Heaven"
+                src="/image copy.png"
+                alt="Somali Heaven"
                 className="travel-header__brand-logo"
               />
             </Link>

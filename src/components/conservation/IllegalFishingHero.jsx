@@ -6,7 +6,7 @@ import '../../pages/SpeciesDirectoryPage.css';
 
 export default function IllegalFishingHero() {
   return (
-    <section className="exp-hero" aria-label="Illegal Fishing — Somalia Blue Heaven Conservation">
+    <section className="exp-hero" aria-label="Illegal Fishing — Somali Heaven Conservation">
       <div className="exp-hero__media" aria-hidden="true">
         <img
           src="/images/img_11.webp"
@@ -49,7 +49,7 @@ export default function IllegalFishingHero() {
           transition={{ duration: 0.7, delay: 0.2 }}
         >
           Illegal and destructive fishing can threaten marine ecosystems, fisheries, and the livelihoods of coastal
-          communities. Somalia Blue Heaven works to increase awareness, support research, and promote sustainable management
+          communities. Somali Heaven works to increase awareness, support research, and promote sustainable management
           of Somalia's marine resources.
         </motion.p>
 

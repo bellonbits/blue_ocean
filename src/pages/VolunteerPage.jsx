@@ -39,7 +39,7 @@ const VOLUNTEER_ROLES = [
     ],
     benefits: [
       'Full accommodation and vessel meals during expedition weeks.',
-      'Official Somalia Blue Heaven Scientific Research Diver certification.',
+      'Official Somali Heaven Scientific Research Diver certification.',
       'Hands-on training in western Indian Ocean coral taxonomy.'
     ]
   },
@@ -206,8 +206,8 @@ export default function VolunteerPage() {
 
   useEffect(() => {
     document.title = isSomali
-      ? 'Iskaa Wax U Qabso & Tabarruc — Somalia Blue Heaven'
-      : 'Volunteer Opportunities — Somalia Blue Heaven';
+      ? 'Iskaa Wax U Qabso & Tabarruc — Somali Heaven'
+      : 'Volunteer Opportunities — Somali Heaven';
     window.scrollTo(0, 0);
   }, [isSomali]);
 
@@ -290,8 +290,8 @@ export default function VolunteerPage() {
             <Info size={18} className="get-involved-notice__icon" />
             <span>
               {isSomali
-                ? 'Dhammaan tabarrucayaasha waxaa la siiyaa tababar badbaado, qalabka lagama maarmaanka ah, iyo shahaado rasmi ah oo ka socota Somalia Blue Heaven.'
-                : 'All volunteer opportunities include comprehensive safety briefings, field kit, and official accreditation from Somalia Blue Heaven.'}
+                ? 'Dhammaan tabarrucayaasha waxaa la siiyaa tababar badbaado, qalabka lagama maarmaanka ah, iyo shahaado rasmi ah oo ka socota Somali Heaven.'
+                : 'All volunteer opportunities include comprehensive safety briefings, field kit, and official accreditation from Somali Heaven.'}
             </span>
           </div>
 
@@ -492,7 +492,7 @@ export default function VolunteerPage() {
 
             <div className="track-modal__section">
               <h4 className="track-modal__section-title">
-                {isSomali ? 'Waxa Somalia Blue Heaven Bixiso' : 'What We Provide'}
+                {isSomali ? 'Waxa Somali Heaven Bixiso' : 'What We Provide'}
               </h4>
               <ul className="track-modal__list">
                 {activeModalRole.benefits.map((ben, idx) => (

@@ -19,7 +19,7 @@ export default function HeroSection() {
       <div className="hero__bg">
         <img
           src="/images/image.webp"
-          alt="Somalia Blue Heaven — Marine life and coastal waters"
+          alt="Somali Heaven — Marine life and coastal waters"
           className="hero__bg-img"
           loading="eager"
           fetchpriority="high"

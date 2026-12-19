@@ -57,7 +57,7 @@ export default function SavedPage() {
   const [destinationsBySlug, setDestinationsBySlug] = useState(new Map());
 
   useEffect(() => {
-    document.title = 'Saved — Somalia Blue Heaven';
+    document.title = 'Saved — Somali Heaven';
     window.scrollTo(0, 0);
   }, []);
 

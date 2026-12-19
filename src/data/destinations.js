@@ -18,7 +18,7 @@ const rawDestinations = [
 
 Because the continental shelf drops rapidly just off the coast, Bosaso is uniquely situated near deep pelagic waters where powerful nutrient-rich seasonal upwellings nourish immense schools of yellowfin tuna, kingfish, and migrating whale sharks.
 
-Along the shoreline, traditional wooden dhow builders continue heritage crafts that have linked the Horn of Africa to the Arabian Peninsula and Indian subcontinent for millennia. Somalia Blue Heaven's research teams operate coastal monitoring stations here tracking fisheries health and marine mammal migrations along the Aden channel.`,
+Along the shoreline, traditional wooden dhow builders continue heritage crafts that have linked the Horn of Africa to the Arabian Peninsula and Indian subcontinent for millennia. Somali Heaven's research teams operate coastal monitoring stations here tracking fisheries health and marine mammal migrations along the Aden channel.`,
     heroImage: '/bosaso_harbor_thumb.webp',
     gallery: [
       '/bosaso_1005_thumb.webp',
@@ -218,7 +218,7 @@ Oceanographically, Hafun is ground zero for the intense Somali Current upwelling
 
 During the 19th century, Bargaal served as a prominent maritime capital, with fortified stone watchtowers still standing sentinel along the beaches. Today, its waters are pristine and largely untouched by heavy industry, offering crystal-clear visibility and vibrant nearshore rocky reefs.
 
-Somalia Blue Heaven works with local elders and fishing cooperatives in Bargaal to document traditional marine territorial rights and protect juvenile fish nurseries in coastal shallows.`,
+Somali Heaven works with local elders and fishing cooperatives in Bargaal to document traditional marine territorial rights and protect juvenile fish nurseries in coastal shallows.`,
     heroImage: '/bargaal_main.webp',
     gallery: [
       '/bargaal_1.webp',
@@ -324,7 +324,7 @@ The underwater topography features dramatic drop-offs with black coral formation
     shortDescription: "A small coastal community on the Bari region shoreline between Xaafuun and Bargaal, built around artisanal fishing and a stretch of rocky, current-swept coastline.",
     fullDescription: `Hurdiya sits along one of the most exposed and least-developed stretches of Puntland's eastern coast, where the seabed drops quickly into cold, nutrient-rich water pushed north by the Somali Current. The town's economy has long been built around artisanal fishing — small crews working hand lines and traps for reef fish, lobster, and pelagic species from open wooden dhows.
 
-Unlike the more sheltered anchorages further south, Hurdiya's coastline is rocky and current-swept, which has kept large-scale development away but made it a productive ground for the fishing families who know its waters. Somalia Blue Heaven is working to document this coastline in more detail — its reef structure, the species that depend on it, and the fishing practices of the community itself — as part of a broader effort to understand and protect Puntland's less-studied eastern shore.`,
+Unlike the more sheltered anchorages further south, Hurdiya's coastline is rocky and current-swept, which has kept large-scale development away but made it a productive ground for the fishing families who know its waters. Somali Heaven is working to document this coastline in more detail — its reef structure, the species that depend on it, and the fishing practices of the community itself — as part of a broader effort to understand and protect Puntland's less-studied eastern shore.`,
     heroImage: '/hafun/Screenshot 2026-09-02 at 12.03.44.webp',
     gallery: [
       '/images/img_07.webp',
@@ -387,7 +387,7 @@ Unlike the more sheltered anchorages further south, Hurdiya's coastline is rocky
 
 Behind the town, the arid Golis mountain range rises sharply from the coastal plain, giving way to a shoreline of pale sand beaches and warm, shallow reef flats that stay calm for much of the year. Traditional fishing communities still work these waters daily for reef fish, shark, and seasonal pelagics.
 
-Somalia Blue Heaven is beginning baseline surveys of Berbera’s nearshore reef flats and lagoon systems, an area of the Gulf of Aden that remains comparatively under-documented despite its long human history.`,
+Somali Heaven is beginning baseline surveys of Berbera’s nearshore reef flats and lagoon systems, an area of the Gulf of Aden that remains comparatively under-documented despite its long human history.`,
     heroImage: '/berbera1.webp',
     gallery: [
       '/berbera2.webp',
@@ -449,7 +449,7 @@ Somalia Blue Heaven is beginning baseline surveys of Berbera’s nearshore reef 
 
 The waters offshore are shallow and calm for much of the year, sheltered by a scatter of low sandy islets, and support seasonal artisanal fishing much as they have for generations.
 
-Somalia Blue Heaven views Zeila as a priority site for documenting how a historic Gulf of Aden port town's marine life and fishing practices have shifted over time, alongside the town's largely unrestored maritime heritage.`,
+Somali Heaven views Zeila as a priority site for documenting how a historic Gulf of Aden port town's marine life and fishing practices have shifted over time, alongside the town's largely unrestored maritime heritage.`,
     heroImage: '/zeila1.webp',
     gallery: [
       '/zeila2.webp',
@@ -504,7 +504,7 @@ Somalia Blue Heaven views Zeila as a priority site for documenting how a histori
 
 Located just south of where the fertile Jubba River empties into the Indian Ocean, Kismayo’s coastal waters are fed by nutrient-dense estuarine outflows that nourish immense mangrove forests, productive crustacean habitats, and vital nursery grounds for reef fish.
 
-The beaches of Kismayo—stretching unbroken for tens of kilometers with powdery white sand—represent some of the finest natural coastlines in Eastern Africa. Somalia Blue Heaven conducts regular community beach cleanups, youth ocean education classes, and mangrove reforestation projects here.`,
+The beaches of Kismayo—stretching unbroken for tens of kilometers with powdery white sand—represent some of the finest natural coastlines in Eastern Africa. Somali Heaven conducts regular community beach cleanups, youth ocean education classes, and mangrove reforestation projects here.`,
     heroImage: '/kismayo1.webp',
     gallery: [
       '/kismayo2.webp',
@@ -656,7 +656,7 @@ The indigenous Bajuni seafaring community has lived on these islands for centuri
 
 Because human activity is minimal here, Ras Kamboni’s beaches serve as vital, undisturbed nesting grounds for green and olive ridley sea turtles. The surrounding ocean waters support dense coral reefs that link seamlessly into the Lamu marine conservation corridors across the border.
 
-Somalia Blue Heaven is actively working with regional rangers and community representatives to designate key stretches of Ras Kamboni as protected marine sanctuaries.`,
+Somali Heaven is actively working with regional rangers and community representatives to designate key stretches of Ras Kamboni as protected marine sanctuaries.`,
     heroImage: '/kamboni1.webp',
     gallery: [
       '/kamboni2.webp',
@@ -727,7 +727,7 @@ The coastal shelf off Mogadishu supports rich pelagic fisheries including king m
       'Historic Hamar Weyne coral-stone district and maritime museum',
       'Vibrant central fish market with daily artisanal landings',
       'Bustling oceanfront promenades and fresh seafood restaurants',
-      'Headquarters of Somalia Blue Heaven Marine Research and Education',
+      'Headquarters of Somali Heaven Marine Research and Education',
     ],
     marineSpecies: [
       {
@@ -779,7 +779,7 @@ The coastal shelf off Mogadishu supports rich pelagic fisheries including king m
 
 Every weekend, thousands of families, students, entrepreneurs, and athletes gather on Liido’s expansive shoreline to swim in the warm Indian Ocean surf, play beach football, enjoy fresh seafood at oceanfront cafes, and watch the sun dip below the horizon.
 
-The beach is protected by a series of nearshore sandbanks and submerged coral outcrops that create safe swimming conditions inside the surf zone. Somalia Blue Heaven conducts regular youth ocean literacy campaigns and community beach stewardship events right here.`,
+The beach is protected by a series of nearshore sandbanks and submerged coral outcrops that create safe swimming conditions inside the surf zone. Somali Heaven conducts regular youth ocean literacy campaigns and community beach stewardship events right here.`,
     heroImage: '/liido1.webp',
     gallery: [
       '/liido2.webp',

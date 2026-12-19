@@ -2,8 +2,8 @@ export const onboardingSlides = [
   {
     id: 'welcome',
     image: '/images/image.webp',
-    eyebrow: 'Somalia Blue Heaven',
-    title: "Discover Somalia's\nSomalia Blue Heaven",
+    eyebrow: 'Somali Heaven',
+    title: "Discover Somalia's\nSomali Heaven",
     body: "Exploring, researching, and protecting one of Africa's most remarkable marine environments — from Puntland to Jubaland.",
   },
   {

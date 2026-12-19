@@ -69,6 +69,7 @@
   height: 32px;
   width: auto;
   object-fit: contain;
+  border-radius: 6px;
   transition: transform 0.2s ease;
 }
 

@@ -20,8 +20,8 @@ export default function SupportPage() {
 
   useEffect(() => {
     document.title = isSomali
-      ? 'Taageer Mashruuc — Somalia Blue Heaven'
-      : 'Support a Project — Somalia Blue Heaven';
+      ? 'Taageer Mashruuc — Somali Heaven'
+      : 'Support a Project — Somali Heaven';
     window.scrollTo(0, 0);
   }, [isSomali]);
 

@@ -23,8 +23,8 @@ export default function CommunityStoryDetailPage() {
   useEffect(() => {
     window.scrollTo(0, 0);
     document.title = story
-      ? `${story.title} — Somalia Blue Heaven Coastal Communities`
-      : 'Story Not Found — Somalia Blue Heaven';
+      ? `${story.title} — Somali Heaven Coastal Communities`
+      : 'Story Not Found — Somali Heaven';
   }, [story]);
 
   if (!story) {

@@ -6,7 +6,7 @@ export default function RajaHero({ onLetsGo }) {
   const isSomali = language === 'so';
 
   return (
-    <section className="raja-hero" aria-label="Somalia Blue Heaven Coastline Hero">
+    <section className="raja-hero" aria-label="Somali Heaven Coastline Hero">
       {/* Background Photography: Authentic Somalia Coastline */}
       <img
         src="/images/image.webp"

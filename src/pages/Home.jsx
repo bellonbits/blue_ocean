@@ -22,7 +22,7 @@ export default function Home() {
 
   return (
     <div className="editorial-home">
-      <main id="main-content" aria-label="Somalia Blue Heaven — Marine Tourism, Research & Conservation">
+      <main id="main-content" aria-label="Somali Heaven — Marine Tourism, Research & Conservation">
         {/* 1. Hero: Grand Ocean Showcase & Quick Booking Bar */}
         <EditorialHero />
 

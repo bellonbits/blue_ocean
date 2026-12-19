@@ -9,7 +9,7 @@ export default function ResearchGeomorphologyPage() {
   useScrollReveal();
 
   useEffect(() => {
-    document.title = 'Coastal Geomorphology & Habitats — Somalia Blue Heaven';
+    document.title = 'Coastal Geomorphology & Habitats — Somali Heaven';
     window.scrollTo(0, 0);
   }, []);
 

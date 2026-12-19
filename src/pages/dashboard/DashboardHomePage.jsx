@@ -19,7 +19,7 @@ export default function DashboardHomePage() {
   const [experienceCount, setExperienceCount] = useState(0);
 
   useEffect(() => {
-    document.title = 'My Dashboard — Somalia Blue Heaven';
+    document.title = 'My Dashboard — Somali Heaven';
     window.scrollTo(0, 0);
   }, []);
 

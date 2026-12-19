@@ -25,8 +25,8 @@ export default function ConservationProjectDetailPage() {
   useEffect(() => {
     window.scrollTo(0, 0);
     document.title = project
-      ? `${project.title} — Somalia Blue Heaven Conservation`
-      : 'Conservation Project Not Found — Somalia Blue Heaven';
+      ? `${project.title} — Somali Heaven Conservation`
+      : 'Conservation Project Not Found — Somali Heaven';
   }, [project]);
 
   if (!project) {

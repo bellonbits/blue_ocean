@@ -10,11 +10,11 @@ export default function ResearchHero() {
   const localizedPath = (path) => `/${language}${path}`;
 
   return (
-    <section className="exp-hero" aria-label="Somalia Blue Heaven Research">
+    <section className="exp-hero" aria-label="Somali Heaven Research">
       <div className="exp-hero__media" aria-hidden="true">
         <img
           src="/images/img_07.webp"
-          alt="Coral reef ecosystem studied by Somalia Blue Heaven's research teams"
+          alt="Coral reef ecosystem studied by Somali Heaven's research teams"
           className="exp-hero__img"
         />
         <div className="exp-hero__overlay" />

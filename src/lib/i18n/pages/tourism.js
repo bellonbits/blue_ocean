@@ -16,10 +16,10 @@ export default {
         ctaDiscoverExperiences: 'Discover Experiences',
       },
       intro: {
-        label: 'Somalia Blue Heaven Tourism',
+        label: 'Somali Heaven Tourism',
         heading: 'A coastline waiting to be discovered.',
         subheading:
-          "Somalia's coastline stretches across thousands of kilometres of Indian Ocean waters, connecting diverse marine ecosystems, coastal landscapes, and communities. Somalia Blue Heaven brings these places together through responsible tourism, marine education, and exploration.",
+          "Somalia's coastline stretches across thousands of kilometres of Indian Ocean waters, connecting diverse marine ecosystems, coastal landscapes, and communities. Somali Heaven brings these places together through responsible tourism, marine education, and exploration.",
         points: {
           explore: {
             title: 'Explore',
@@ -27,7 +27,7 @@ export default {
           },
           learn: {
             title: 'Learn',
-            text: "Understand the marine environment and the wildlife that depends on it, grounded in Somalia Blue Heaven's own field research.",
+            text: "Understand the marine environment and the wildlife that depends on it, grounded in Somali Heaven's own field research.",
           },
           protect: {
             title: 'Protect',
@@ -46,7 +46,7 @@ export default {
         label: 'Ocean Experiences',
         heading: 'Experience the ocean.',
         subheading:
-          "Somalia Blue Heaven is building a growing network of responsible ocean experiences across Somalia — some active today, others coming soon. We never imply a tour, operator, or booking is available before it's confirmed.",
+          "Somali Heaven is building a growing network of responsible ocean experiences across Somalia — some active today, others coming soon. We never imply a tour, operator, or booking is available before it's confirmed.",
         ctaSeeAll: 'See All Experiences',
       },
       marineLife: {
@@ -111,7 +111,7 @@ export default {
         label: 'Research Behind the Experience',
         heading: 'Explore with knowledge.',
         subheading:
-          "Before exploring a reef, learn what lives there — every destination on this page connects back to Somalia Blue Heaven's own field research.",
+          "Before exploring a reef, learn what lives there — every destination on this page connects back to Somali Heaven's own field research.",
         ctaExplore: 'Explore',
         ctaExploreResearch: 'Explore Our Research',
       },
@@ -125,17 +125,17 @@ export default {
         heading: 'Your next ocean experience',
         headingAccent: 'starts here.',
         subtext:
-          'Discover destinations, explore marine life, and learn about the coast. Somalia Blue Heaven is building a growing network of responsible ocean experiences across Somalia — most are still coming soon.',
+          'Discover destinations, explore marine life, and learn about the coast. Somali Heaven is building a growing network of responsible ocean experiences across Somalia — most are still coming soon.',
         ctaExplore: 'Explore Experiences',
       },
       getInvolved: {
         label: 'Get Involved',
-        heading: 'Your path into Somalia Blue Heaven.',
+        heading: 'Your path into Somali Heaven.',
         paths: {
           visit: { title: 'Visit', text: 'Explore the coast.' },
           learn: { title: 'Learn', text: 'Discover marine life and research.' },
           support: { title: 'Support', text: 'Support conservation.' },
-          partner: { title: 'Partner', text: 'Work with Somalia Blue Heaven.' },
+          partner: { title: 'Partner', text: 'Work with Somali Heaven.' },
         },
       },
       closingCta: {
@@ -158,10 +158,10 @@ export default {
         ctaDiscoverExperiences: 'Ogoow Waaya-aragnimooyinka',
       },
       intro: {
-        label: 'Dalxiiska Somalia Blue Heaven',
+        label: 'Dalxiiska Somali Heaven',
         heading: 'Xeeb sugaysa in la sahamiyo.',
         subheading:
-          "Xeebta Soomaaliya waxay ku fidsan tahay kumanaan kilomitir oo ah biyaha Badweynta Hindiya, iyadoo isku xidhaysa nidaamyo kala duwan oo deegaan badeed, muuqaallo xeebeed, iyo bulshooyin. Somalia Blue Heaven waxay isku keentaa goobahan iyadoo adeegsanaysa dalxiis mas'uul ah, waxbarasho badeed, iyo sahaminta.",
+          "Xeebta Soomaaliya waxay ku fidsan tahay kumanaan kilomitir oo ah biyaha Badweynta Hindiya, iyadoo isku xidhaysa nidaamyo kala duwan oo deegaan badeed, muuqaallo xeebeed, iyo bulshooyin. Somali Heaven waxay isku keentaa goobahan iyadoo adeegsanaysa dalxiis mas'uul ah, waxbarasho badeed, iyo sahaminta.",
         points: {
           explore: {
             title: 'Sahaminta',
@@ -169,7 +169,7 @@ export default {
           },
           learn: {
             title: 'Barashada',
-            text: "Fahan deegaanka badda iyo xayawaanka ku tiirsan, oo ku salaysan cilmi-baarista goobeed ee Somalia Blue Heaven.",
+            text: "Fahan deegaanka badda iyo xayawaanka ku tiirsan, oo ku salaysan cilmi-baarista goobeed ee Somali Heaven.",
           },
           protect: {
             title: 'Ilaalinta',
@@ -188,7 +188,7 @@ export default {
         label: 'Waaya-aragnimooyinka Badda',
         heading: 'La kulan badda.',
         subheading:
-          "Somalia Blue Heaven waxay dhisaysaa shabakad sii kordhaysa oo ah waaya-aragnimooyin badeed oo mas'uul ah oo ku kala yaal Soomaaliya. Qaar hadda shaqaynaya, kuwa kalena dhawaan la bilaabi doono. Marnaba kama sheegno in dalxiis, hawlwadeen, ama ballansiga la heli karo intaanu la xaqiijin.",
+          "Somali Heaven waxay dhisaysaa shabakad sii kordhaysa oo ah waaya-aragnimooyin badeed oo mas'uul ah oo ku kala yaal Soomaaliya. Qaar hadda shaqaynaya, kuwa kalena dhawaan la bilaabi doono. Marnaba kama sheegno in dalxiis, hawlwadeen, ama ballansiga la heli karo intaanu la xaqiijin.",
         ctaSeeAll: 'Arag Dhammaan Waaya-aragnimooyinka',
       },
       marineLife: {
@@ -253,7 +253,7 @@ export default {
         label: 'Cilmi-baarista Ka Dambeysa Waaya-aragnimada',
         heading: 'Ku daalac aqoon.',
         subheading:
-          "Ka hor inta aadan daalicin meel xeebeed, baro waxa ku nool. Meel kasta oo bogga ku taal waxay xiriir la leedahay cilmi-baarista goobeed ee Somalia Blue Heaven.",
+          "Ka hor inta aadan daalicin meel xeebeed, baro waxa ku nool. Meel kasta oo bogga ku taal waxay xiriir la leedahay cilmi-baarista goobeed ee Somali Heaven.",
         ctaExplore: 'Sahamiso',
         ctaExploreResearch: 'Daalac Cilmi-baaristayada',
       },
@@ -267,17 +267,17 @@ export default {
         heading: 'Waaya-aragnimadaada xiga ee badda',
         headingAccent: 'waxay ka bilaabantaa halkan.',
         subtext:
-          "Daalac meelaha, sahamiso nolosha badeed, oo baro xeebta. Somalia Blue Heaven waxay dhisaysaa shabakad sii kordhaysa oo ah waaya-aragnimooyin badeed oo mas'uul ah oo ku kala yaal Soomaaliya, inta badan weli way soo socdaan.",
+          "Daalac meelaha, sahamiso nolosha badeed, oo baro xeebta. Somali Heaven waxay dhisaysaa shabakad sii kordhaysa oo ah waaya-aragnimooyin badeed oo mas'uul ah oo ku kala yaal Soomaaliya, inta badan weli way soo socdaan.",
         ctaExplore: 'Sahamiso Waaya-aragnimooyinka',
       },
       getInvolved: {
         label: 'Ka Qaybgal',
-        heading: 'Waddadaada Somalia Blue Heaven.',
+        heading: 'Waddadaada Somali Heaven.',
         paths: {
           visit: { title: 'Booqo', text: 'Ka daalac xeebta.' },
           learn: { title: 'Baro', text: 'Ogow nolosha badeed iyo cilmi-baarista.' },
           support: { title: 'Taageer', text: 'Taageer ilaalinta.' },
-          partner: { title: 'Iskaashi', text: 'La shaqee Somalia Blue Heaven.' },
+          partner: { title: 'Iskaashi', text: 'La shaqee Somali Heaven.' },
         },
       },
       closingCta: {

@@ -8,11 +8,11 @@ export default function AboutHero() {
   const localizedPath = (path) => `/${language}${path}`;
 
   return (
-    <section className="exp-hero" aria-label="About Somalia Blue Heaven">
+    <section className="exp-hero" aria-label="About Somali Heaven">
       <div className="exp-hero__media" aria-hidden="true">
         <img
           src="/MOGADISHUBEACH%20LEDE.webp"
-          alt="Mogadishu's coast, home to Somalia Blue Heaven's headquarters"
+          alt="Mogadishu's coast, home to Somali Heaven's headquarters"
           className="exp-hero__img"
         />
         <div className="exp-hero__overlay" />

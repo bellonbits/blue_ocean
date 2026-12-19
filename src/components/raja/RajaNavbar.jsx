@@ -58,10 +58,10 @@ export default function RajaNavbar({ onOpenMenu, onGetStarted }) {
   return (
     <header className="raja-nav" role="navigation" aria-label="Main Navigation">
       {/* Brand Logo on the left */}
-      <Link to={localizedPath('/')} className="raja-nav__brand" aria-label="Somalia Blue Heaven Home">
+      <Link to={localizedPath('/')} className="raja-nav__brand" aria-label="Somali Heaven Home">
         <img
-          src="/Somalia Blue Heaven Wave Logo.png"
-          alt="Somalia Blue Heaven"
+          src="/image copy.png"
+          alt="Somali Heaven"
           className="raja-nav__brand-img"
         />
       </Link>

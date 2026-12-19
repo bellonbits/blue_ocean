@@ -12,7 +12,7 @@ export default function TeamDirectoryPage() {
   useScrollReveal();
 
   useEffect(() => {
-    document.title = 'Our Team — Somalia Blue Heaven';
+    document.title = 'Our Team — Somali Heaven';
     window.scrollTo(0, 0);
   }, []);
 

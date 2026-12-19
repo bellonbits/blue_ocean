@@ -34,8 +34,8 @@ export default function CoastalCommunitiesPage() {
 
   useEffect(() => {
     document.title = isSomali
-      ? 'Bulshooyinka Xeebaha & Dhaxalka Badda — Somalia Blue Heaven'
-      : 'Coastal Communities & Living Heritage — Somalia Blue Heaven';
+      ? 'Bulshooyinka Xeebaha & Dhaxalka Badda — Somali Heaven'
+      : 'Coastal Communities & Living Heritage — Somali Heaven';
     window.scrollTo(0, 0);
   }, [isSomali]);
 
@@ -267,8 +267,8 @@ export default function CoastalCommunitiesPage() {
             </h2>
             <p className="portal-about__body">
               {isSomali
-                ? 'Bulshooyinka xeebaha Soomaaliya ma aha oo kaliya dad ku nool cidhifka biyaha — waa dadka kumanaanka sano dhowrayay deegaanka, baranayay socodka dabaylaha iyo xiddigaha, oo noloshoodu ku tiirsan tahay badweynta. Somalia Blue Heaven waxay aaminsan tahay in badbaadada badda ay ka bilaabato xoojinta dadkeeda.'
-                : 'Somalia’s coastal communities are not merely shoreline residents — they are generational ocean guardians. For centuries, their artisanal knowledge of monsoon currents, reef nurseries, and ethical catch practices preserved our waters. Somalia Blue Heaven partners directly with coastal families to ensure conservation empowers local livelihoods.'}
+                ? 'Bulshooyinka xeebaha Soomaaliya ma aha oo kaliya dad ku nool cidhifka biyaha — waa dadka kumanaanka sano dhowrayay deegaanka, baranayay socodka dabaylaha iyo xiddigaha, oo noloshoodu ku tiirsan tahay badweynta. Somali Heaven waxay aaminsan tahay in badbaadada badda ay ka bilaabato xoojinta dadkeeda.'
+                : 'Somalia’s coastal communities are not merely shoreline residents — they are generational ocean guardians. For centuries, their artisanal knowledge of monsoon currents, reef nurseries, and ethical catch practices preserved our waters. Somali Heaven partners directly with coastal families to ensure conservation empowers local livelihoods.'}
             </p>
 
             <div className="portal-about__features">
@@ -383,7 +383,7 @@ export default function CoastalCommunitiesPage() {
           </h2>
           <p className="portal-section-subtitle">
             {isSomali
-              ? 'Wada-shaqeynta dhabta ah ee u dhaxeysa saynisyahannada Somalia Blue Heaven iyo bulshooyinka maxalliga ah.'
+              ? 'Wada-shaqeynta dhabta ah ee u dhaxeysa saynisyahannada Somali Heaven iyo bulshooyinka maxalliga ah.'
               : 'Direct collaborative programs joining marine scientific expertise with deep generational community wisdom.'}
           </p>
         </div>
@@ -567,12 +567,12 @@ export default function CoastalCommunitiesPage() {
         </div>
       </section>
 
-      {/* 7. #BlueHeavenCommunities Visual Photo Collage */}
+      {/* 7. #SomaliHeavenCommunities Visual Photo Collage */}
       <section className="portal-card-section" aria-label="Visual Community Diaries">
         <div className="portal-section-header">
           <span className="portal-section-tag">
             <Camera size={13} style={{ display: 'inline', marginRight: 4 }} />
-            #BlueHeavenCommunities
+            #SomaliHeavenCommunities
           </span>
           <h2 className="portal-section-title">
             {isSomali ? 'Nolosha & Dhaqanka Xeebaha' : 'Living Heritage Along the Shore'}

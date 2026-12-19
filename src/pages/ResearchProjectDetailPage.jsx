@@ -36,8 +36,8 @@ export default function ResearchProjectDetailPage() {
   useEffect(() => {
     window.scrollTo(0, 0);
     document.title = project
-      ? `${project.title} — Somalia Blue Heaven Research`
-      : 'Research Project Not Found — Somalia Blue Heaven';
+      ? `${project.title} — Somali Heaven Research`
+      : 'Research Project Not Found — Somali Heaven';
   }, [project]);
 
   if (!project) {

@@ -72,10 +72,10 @@ export default function Footer() {
         <div className="nature-footer__grid">
           {/* Column 1: Brand & Newsletter */}
           <div className="nature-footer__col nature-footer__col--brand">
-            <Link to={localizedPath('/')} className="nature-footer__logo-link" aria-label="Somalia Blue Heaven">
+            <Link to={localizedPath('/')} className="nature-footer__logo-link" aria-label="Somali Heaven">
               <img
-                src="/Somalia Blue Heaven Wave Logo Blue.png"
-                alt="Somalia Blue Heaven"
+                src="/image copy.png"
+                alt="Somali Heaven"
                 className="nature-footer__logo-img"
               />
             </Link>
@@ -213,7 +213,7 @@ export default function Footer() {
         {/* Bottom Bar: Copyright & Legal */}
         <div className="nature-footer__bottom">
           <p className="nature-footer__copyright">
-            © {currentYear} Somalia Blue Heaven. {isSomali ? 'Dhammaan xuquuqda waa la dhowray.' : 'All rights reserved.'} Somalia's Living Coastline.
+            © {currentYear} Somali Heaven. {isSomali ? 'Dhammaan xuquuqda waa la dhowray.' : 'All rights reserved.'} Somalia's Living Coastline.
           </p>
 
           <div className="nature-footer__legal-links">

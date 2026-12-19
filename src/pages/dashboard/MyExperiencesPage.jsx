@@ -23,7 +23,7 @@ export default function MyExperiencesPage() {
   const [activeTab, setActiveTab] = useState('all');
 
   useEffect(() => {
-    document.title = 'My Experiences — Somalia Blue Heaven';
+    document.title = 'My Experiences — Somali Heaven';
     window.scrollTo(0, 0);
   }, []);
 

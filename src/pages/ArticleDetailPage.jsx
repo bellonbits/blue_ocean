@@ -21,8 +21,8 @@ export default function ArticleDetailPage() {
   useEffect(() => {
     window.scrollTo(0, 0);
     document.title = article
-      ? `${article.title} — Somalia Blue Heaven`
-      : 'Story Not Found — Somalia Blue Heaven';
+      ? `${article.title} — Somali Heaven`
+      : 'Story Not Found — Somali Heaven';
   }, [article]);
 
   if (!article) {

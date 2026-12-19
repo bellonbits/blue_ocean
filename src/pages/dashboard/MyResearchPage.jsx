@@ -10,7 +10,7 @@ export default function MyResearchPage() {
   const { language } = useLanguage();
 
   useEffect(() => {
-    document.title = 'My Research — Somalia Blue Heaven';
+    document.title = 'My Research — Somali Heaven';
     window.scrollTo(0, 0);
   }, []);
 

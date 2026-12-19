@@ -8,7 +8,7 @@ export default function TourismHero() {
   const localizedPath = (path) => `/${language}${path}`;
 
   return (
-    <section className="exp-hero" aria-label="Tourism — Somalia Blue Heaven">
+    <section className="exp-hero" aria-label="Tourism — Somali Heaven">
       <div className="exp-hero__media" aria-hidden="true">
         <img src="/images/image.webp" alt="Somalia's coastline meeting the Indian Ocean" className="exp-hero__img" />
         <div className="exp-hero__overlay" />

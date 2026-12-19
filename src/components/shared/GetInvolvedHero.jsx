@@ -4,7 +4,7 @@ import '../experiences/ExperiencesHero.css';
 
 export default function GetInvolvedHero() {
   return (
-    <section className="exp-hero" aria-label="Get Involved with Somalia Blue Heaven">
+    <section className="exp-hero" aria-label="Get Involved with Somali Heaven">
       <div className="exp-hero__media" aria-hidden="true">
         <img
           src="/exp_scuba_diving.webp"

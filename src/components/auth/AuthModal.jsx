@@ -97,10 +97,10 @@ export default function AuthModal() {
         <div className="auth-modal__header">
           <div className="auth-modal__badge">
             <Waves size={14} className="auth-modal__badge-icon" />
-            <span>Somalia Blue Heaven Platform</span>
+            <span>Somali Heaven Platform</span>
           </div>
           <h2 className="auth-modal__title">
-            {authModalTab === 'login' ? 'Welcome Back' : 'Join Somalia Blue Heaven'}
+            {authModalTab === 'login' ? 'Welcome Back' : 'Join Somali Heaven'}
           </h2>
           <p className="auth-modal__subtitle">
             {authModalTab === 'login'

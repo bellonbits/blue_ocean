@@ -50,8 +50,8 @@ export default function OceanExperiencesPage() {
 
   useEffect(() => {
     document.title = isSomali
-      ? 'Khibradaha Badda Soomaaliya — Somalia Blue Heaven'
-      : 'Ocean Experiences — Somalia Blue Heaven';
+      ? 'Khibradaha Badda Soomaaliya — Somali Heaven'
+      : 'Ocean Experiences — Somali Heaven';
     window.scrollTo(0, 0);
   }, [isSomali]);
 

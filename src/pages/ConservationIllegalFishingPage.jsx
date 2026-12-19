@@ -10,12 +10,12 @@ export default function ConservationIllegalFishingPage() {
   useScrollReveal();
 
   useEffect(() => {
-    document.title = 'Illegal Fishing — Somalia Blue Heaven Conservation';
+    document.title = 'Illegal Fishing — Somali Heaven Conservation';
     window.scrollTo(0, 0);
   }, []);
 
   return (
-    <main id="main-content" className="conservation-illegal-fishing-page" aria-label="Illegal Fishing — Somalia Blue Heaven Conservation">
+    <main id="main-content" className="conservation-illegal-fishing-page" aria-label="Illegal Fishing — Somali Heaven Conservation">
       <IllegalFishingHero />
       <IllegalFishingApproach />
       <IllegalFishingProjects />

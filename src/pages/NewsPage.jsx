@@ -35,8 +35,8 @@ export default function NewsPage() {
 
   useEffect(() => {
     document.title = isSomali
-      ? 'Wararka & Sahaminta Badda Soomaaliya — Somalia Blue Heaven'
-      : 'News & Maritime Dispatches — Somalia Blue Heaven';
+      ? 'Wararka & Sahaminta Badda Soomaaliya — Somali Heaven'
+      : 'News & Maritime Dispatches — Somali Heaven';
     window.scrollTo(0, 0);
   }, [isSomali]);
 
@@ -50,7 +50,7 @@ export default function NewsPage() {
         ? 'Aragti Naadir Ah: Libaax-Badeed 9-Mitir ah oo lagu arkay Boosaaso'
         : 'Rare 9-Metre Whale Shark Sighting Documented Off Bosaso',
       desc: isSomali
-        ? 'Kooxda cilmi-baarista ee Somalia Blue Heaven ayaa xaqiijisay libaax-badeed weyn oo ku dabaalanayay biyaha Gacanka Cadmeed, taasoo muujinaysa caafimaadka noolaha badda ee deegaanka.'
+        ? 'Kooxda cilmi-baarista ee Somali Heaven ayaa xaqiijisay libaax-badeed weyn oo ku dabaalanayay biyaha Gacanka Cadmeed, taasoo muujinaysa caafimaadka noolaha badda ee deegaanka.'
         : 'Researchers from the Elasmobranch Unit logged a juvenile whale shark surface-feeding off Puntland — the first confirmed sighting in over a decade.',
       link: '/news/whale-shark-puntland',
       image: '/images/img_02.webp',
@@ -197,7 +197,7 @@ export default function NewsPage() {
     {
       title: isSomali ? 'War-saxaafadeed: Aagga La Ilaaliyo ee Gacanka Cadmeed' : 'Press Release: Gulf of Aden Marine Protected Haven Established',
       desc: isSomali
-        ? 'Somalia Blue Heaven waxay si rasmi ah u shaacisay ballaarinta aagagga kormeerka sayniska ee xeebaha Boosaaso iyo Raas Caseyr.'
+        ? 'Somali Heaven waxay si rasmi ah u shaacisay ballaarinta aagagga kormeerka sayniska ee xeebaha Boosaaso iyo Raas Caseyr.'
         : 'Formal establishment of science-backed seasonal no-take zones protecting whale shark corridors and breeding grouper aggregations.',
       date: isSomali ? 'Sebtembar 2026' : 'September 2026',
       location: isSomali ? 'Boosaaso, Puntland' : 'Bosaso Marine HQ',
@@ -294,8 +294,8 @@ export default function NewsPage() {
             </h2>
             <p className="portal-about__body">
               {isSomali
-                ? 'Somalia Blue Heaven waxay si joogto ah u daabacdaa xogaha dhabta ah ee laga helo xeebaha dalka — heerkulka biyaha, socdaalka libaax-badeedka, xaaladda dhagaxleyda badda, iyo guulaha ilaalinta deegaanka. Ma jiro meel kale oo laga helo xog qoto dheer oo ku saabsan badda Soomaaliya.'
-                : 'Decades of scientific isolation left Somalia’s waters largely undocumented in global journals. Somalia Blue Heaven produces sovereign, peer-reviewed, and community-verified dispatches to illuminate our living ocean with unmatched depth and integrity.'}
+                ? 'Somali Heaven waxay si joogto ah u daabacdaa xogaha dhabta ah ee laga helo xeebaha dalka — heerkulka biyaha, socdaalka libaax-badeedka, xaaladda dhagaxleyda badda, iyo guulaha ilaalinta deegaanka. Ma jiro meel kale oo laga helo xog qoto dheer oo ku saabsan badda Soomaaliya.'
+                : 'Decades of scientific isolation left Somalia’s waters largely undocumented in global journals. Somali Heaven produces sovereign, peer-reviewed, and community-verified dispatches to illuminate our living ocean with unmatched depth and integrity.'}
             </p>
 
             <div className="portal-about__features">
@@ -588,12 +588,12 @@ export default function NewsPage() {
         </div>
       </section>
 
-      {/* 7. #BlueHeavenFieldLogs Visual Photo Collage */}
+      {/* 7. #SomaliHeavenFieldLogs Visual Photo Collage */}
       <section className="portal-card-section" aria-label="Visual Field Logs">
         <div className="portal-section-header">
           <span className="portal-section-tag">
             <Camera size={13} style={{ display: 'inline', marginRight: 4 }} />
-            #BlueHeavenFieldLogs
+            #SomaliHeavenFieldLogs
           </span>
           <h2 className="portal-section-title">
             {isSomali ? 'Sawirrada & Diirada Duurjoogta' : 'Photographic Field Archives'}

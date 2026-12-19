@@ -130,7 +130,7 @@ export default function EditorialHero() {
   return (
     <section
       className="hero-cinema"
-      aria-label="Somalia Blue Heaven Marine Tourism"
+      aria-label="Somali Heaven Marine Tourism"
     >
       {/* 1. IMMERSIVE FULL-BLEED BACKGROUND OCEAN CANVAS (NO WHITE CUTS / NO DIVIDING LINES) */}
       <div className="hero-cinema__bg-container">
@@ -197,8 +197,8 @@ export default function EditorialHero() {
               transition={{ duration: 0.75, delay: 0.22 }}
             >
               {isSomali
-                ? 'Somalia Blue Heaven waa goobtaada koowaad ee lagu helo safarka badda ee kugu habboon. Ku raaxayso 3,330 km oo biyo buluug ah iyo shacaab bikro ah.'
-                : 'Somalia Blue Heaven is your go to destination for finding the perfect ocean haven to suit your needs. With 3,330 km of pristine turquoise lagoons and virgin coral reefs across East Africa.'}
+                ? 'Somali Heaven waa goobtaada koowaad ee lagu helo safarka badda ee kugu habboon. Ku raaxayso 3,330 km oo biyo buluug ah iyo shacaab bikro ah.'
+                : 'Somali Heaven is your go to destination for finding the perfect ocean haven to suit your needs. With 3,330 km of pristine turquoise lagoons and virgin coral reefs across East Africa.'}
             </motion.p>
 
             {/* Creative Luminous Ocean Action Button */}

@@ -99,7 +99,7 @@ const PARTNER_TRACKS = [
     scopeSo: 'Dhisidda heerar sare oo quusid ah, doonyaha shiraaca, iyo safarro dabeecadda ilaalinaya oo aan waxyeellayn nolosha badda.',
     deliverablesSBH: [
       'Somalia Blue Flag eco-certification badge and official verification seal.',
-      'Featured placement on the Somalia Blue Heaven tourist discovery portal.',
+      'Featured placement on the Somali Heaven tourist discovery portal.',
       'Safety, first-aid, and marine-naturalist training for local boat skippers and guides.'
     ],
     deliverablesPartner: [
@@ -170,8 +170,8 @@ export default function PartnerPage() {
 
   useEffect(() => {
     document.title = isSomali
-      ? 'Nala Shaqee & Iskaashi — Somalia Blue Heaven'
-      : 'Partner With Us — Somalia Blue Heaven';
+      ? 'Nala Shaqee & Iskaashi — Somali Heaven'
+      : 'Partner With Us — Somali Heaven';
     window.scrollTo(0, 0);
   }, [isSomali]);
 
@@ -256,7 +256,7 @@ export default function PartnerPage() {
           <span className="label-text">{isSomali ? 'ISKAASHIGA SOOMAALIYA' : 'PARTNER WITH US'}</span>
           <div className="divider" />
           <h1 className="species-dir-hero__title">
-            {isSomali ? 'Wada-shaqayn abuureysa saameyn waarta.' : 'Work with Somalia Blue Heaven to create lasting impact.'}
+            {isSomali ? 'Wada-shaqayn abuureysa saameyn waarta.' : 'Work with Somali Heaven to create lasting impact.'}
           </h1>
           <p className="species-dir-hero__desc">
             {isSomali
@@ -273,7 +273,7 @@ export default function PartnerPage() {
             <Info size={18} className="get-involved-notice__icon" />
             <span>
               {isSomali
-                ? 'Somalia Blue Heaven waxay dhistay heshiisyo rasmi ah oo ku salaysan is-aaminid, daah-furnaan buuxda, iyo ilaalinta madax-bannaanida badda Soomaaliya.'
+                ? 'Somali Heaven waxay dhistay heshiisyo rasmi ah oo ku salaysan is-aaminid, daah-furnaan buuxda, iyo ilaalinta madax-bannaanida badda Soomaaliya.'
                 : 'All collaborations operate under formal Memorandums of Understanding (MoU) guaranteeing mutual scientific sovereignty, local capacity transfer, and verified ecological outcomes.'}
             </span>
           </div>
@@ -447,7 +447,7 @@ export default function PartnerPage() {
 
             <div className="track-modal__section">
               <h4 className="track-modal__section-title">
-                {isSomali ? 'Waxa Somalia Blue Heaven Bixiso' : 'What Somalia Blue Heaven Provides'}
+                {isSomali ? 'Waxa Somali Heaven Bixiso' : 'What Somali Heaven Provides'}
               </h4>
               <ul className="track-modal__list">
                 {activeModalTrack.deliverablesSBH.map((item, idx) => (

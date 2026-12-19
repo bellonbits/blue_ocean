@@ -31,7 +31,7 @@ export default function EditorialCTA() {
 
         <p className="editorial-cta__desc">
           {isSomali
-            ? 'Haddii aad doonayso dabaasha shacaabka bikro ah, quusidda reef-ka, safar doon dhaqameed ah, ama sawir-qaadista xeebaha ugu quruxda badan Afrika — safarkaaga Somalia Blue Heaven halkan buu ka bilaabmayaa.'
+            ? 'Haddii aad doonayso dabaasha shacaabka bikro ah, quusidda reef-ka, safar doon dhaqameed ah, ama sawir-qaadista xeebaha ugu quruxda badan Afrika — safarkaaga Somali Heaven halkan buu ka bilaabmayaa.'
             : 'Whether joining a guided coral snorkeling excursion, diving untouched drop-offs, booking a traditional dhow voyage, or planning a custom coastal media expedition — your journey begins here.'}
         </p>
 

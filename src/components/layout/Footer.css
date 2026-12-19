@@ -1,5 +1,5 @@
 /* =========================================================
-   SOMALIA BLUE HEAVEN — White Footer Canvas
+   SOMALI HEAVEN — White Footer Canvas
    Theme: Pure White & Ocean Blue (#ffffff / #0284c7)
    - Background: Pure White with subtle crisp borders
    - Typography: Unified Plus Jakarta Sans font
@@ -61,6 +61,7 @@
   width: auto;
   max-width: 240px;
   object-fit: contain;
+  border-radius: 10px;
 }
 
 .nature-footer__tagline {

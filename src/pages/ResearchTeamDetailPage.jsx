@@ -20,7 +20,7 @@ export default function ResearchTeamDetailPage() {
 
   useEffect(() => {
     window.scrollTo(0, 0);
-    document.title = team ? `${team.name} — Somalia Blue Heaven Research Team` : 'Team Not Found — Somalia Blue Heaven';
+    document.title = team ? `${team.name} — Somali Heaven Research Team` : 'Team Not Found — Somali Heaven';
   }, [team]);
 
   if (!team) {

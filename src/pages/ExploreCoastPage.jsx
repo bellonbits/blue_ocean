@@ -194,8 +194,8 @@ export default function ExploreCoastPage() {
 
   useEffect(() => {
     document.title = isSomali
-      ? 'Sahami Xeebaha Soomaaliya (3,330 KM) — Somalia Blue Heaven'
-      : "Explore Somalia's Coast (3,330 KM) — Somalia Blue Heaven";
+      ? 'Sahami Xeebaha Soomaaliya (3,330 KM) — Somali Heaven'
+      : "Explore Somalia's Coast (3,330 KM) — Somali Heaven";
     window.scrollTo(0, 0);
   }, [isSomali]);
 

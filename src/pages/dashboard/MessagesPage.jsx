@@ -10,7 +10,7 @@ export default function MessagesPage() {
   const [loading, setLoading] = useState(true);
 
   useEffect(() => {
-    document.title = 'Messages — Somalia Blue Heaven';
+    document.title = 'Messages — Somali Heaven';
     window.scrollTo(0, 0);
   }, []);
 

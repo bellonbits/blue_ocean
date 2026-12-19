@@ -185,7 +185,7 @@ export default function TourismSection() {
   };
 
   return (
-    <section id="tourism-section" className="travel-style-section" aria-label="Somalia Blue Heaven Coastal Havens">
+    <section id="tourism-section" className="travel-style-section" aria-label="Somali Heaven Coastal Havens">
       <div className="travel-style-container">
         {/* ---------------------------------------------------------
             1. TOP EDITORIAL STATEMENT & SOCIAL PROOF BANNER
@@ -196,7 +196,7 @@ export default function TourismSection() {
           <div className="travel-brand-proof">
             <div className="travel-brand-proof__badge">
               <Waves size={14} className="travel-brand-proof__icon" />
-              <span className="travel-brand-proof__brand">Somalia Blue Heaven</span>
+              <span className="travel-brand-proof__brand">Somali Heaven</span>
               <span className="travel-brand-proof__star">★</span>
               <span className="travel-brand-proof__stat">
                 {isSomali ? '3,330 KM oo Xeeb Bikro ah' : '3,330 KM Untouched Coastline'}
@@ -214,12 +214,12 @@ export default function TourismSection() {
           <h2 className="travel-editorial-title">
             {isSomali ? (
               <>
-                Somalia Blue Heaven Micnaheedu Waa <br />
+                Somali Heaven Micnaheedu Waa <br />
                 <span className="travel-editorial-title__highlight">Xeebaha Bikrada ah.</span>
               </>
             ) : (
               <>
-                Somalia Blue Heaven means <br />
+                Somali Heaven means <br />
                 <span className="travel-editorial-title__highlight">Going Coastal.</span>
               </>
             )}
