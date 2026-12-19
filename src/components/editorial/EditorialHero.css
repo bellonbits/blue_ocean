@@ -61,16 +61,15 @@
               opacity 0.6s ease-in-out;
 }
 
-/* Luminous Multi-Stop Scrim: Left vignette protects typography while keeping ocean water vibrant */
+/* Luminous Multi-Stop Scrim: Balanced center vignette protects centered typography while keeping ocean water vibrant */
 .hero-cinema__overlay-scrim {
   position: absolute;
   inset: 0;
-  background: linear-gradient(
-    96deg,
-    rgba(7, 27, 43, 0.78) 0%,
-    rgba(7, 27, 43, 0.52) 36%,
-    rgba(7, 27, 43, 0.16) 65%,
-    rgba(7, 27, 43, 0.02) 100%
+  background: radial-gradient(
+    ellipse at center,
+    rgba(7, 27, 43, 0.62) 0%,
+    rgba(7, 27, 43, 0.38) 58%,
+    rgba(7, 27, 43, 0.22) 100%
   );
   z-index: 1;
 }
@@ -103,7 +102,8 @@
   padding: 0 clamp(20px, 4vw, 60px);
   display: flex;
   flex-direction: column;
-  justify-content: space-between;
+  justify-content: center;
+  align-items: center;
   flex: 1;
 }
 
@@ -116,8 +116,14 @@
 }
 
 .hero-cinema__main-row--simple {
-  display: block;
-  max-width: 660px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  text-align: center;
+  max-width: 760px;
+  width: 100%;
+  margin: 0 auto;
   padding-top: 0;
 }
 
@@ -125,6 +131,11 @@
 .hero-cinema__content {
   display: flex;
   flex-direction: column;
+}
+
+.hero-cinema__main-row--simple .hero-cinema__content {
+  align-items: center;
+  text-align: center;
 }
 
 /* Glowing Live Telemetry Pill */
@@ -213,16 +224,18 @@
   font-family: var(--eo-font-sans, 'Plus Jakarta Sans', -apple-system, BlinkMacSystemFont, sans-serif);
   font-size: clamp(14.5px, 1.15vw, 16.5px);
   font-weight: 400;
-  color: #d7e2eb;
+  color: #e2ecf4;
   line-height: 1.62;
-  margin: 0 0 20px 0;
-  max-width: 560px;
+  margin: 0 auto 24px auto;
+  max-width: 580px;
   text-shadow: 0 2px 10px rgba(7, 27, 43, 0.6);
 }
 
 /* Creative Luminous Ocean Action Capsule Button */
 .hero-cinema__action-row {
-  margin: 0 0 28px 0;
+  display: flex;
+  justify-content: center;
+  margin: 0;
 }
 
 .hero-cinema__capsule-btn {
