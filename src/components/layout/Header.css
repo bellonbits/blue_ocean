@@ -235,19 +235,27 @@
   align-items: center;
   text-decoration: none;
   flex-shrink: 0;
-  outline: none;
   padding: 4px 0;
+  border-radius: 10px;
 }
 
 .travel-header__brand-logo {
-  height: clamp(38px, 4.8vh, 48px);
+  height: clamp(44px, 5.6vh, 56px);
   width: auto;
-  max-width: 175px;
+  max-width: clamp(140px, 14vw, 210px);
   object-fit: contain;
-  border-radius: 8px;
+  border-radius: 10px;
   display: block;
   transition: transform 0.25s cubic-bezier(0.16, 1, 0.3, 1),
-              opacity 0.2s ease;
+              background-color 0.25s ease,
+              box-shadow 0.25s ease,
+              padding 0.25s ease;
+}
+
+.travel-header--transparent .travel-header__brand-logo {
+  background: rgba(255, 255, 255, 0.94);
+  padding: 4px 10px;
+  box-shadow: 0 4px 16px rgba(0, 0, 0, 0.22);
 }
 
 .travel-header__brand:hover .travel-header__brand-logo {
@@ -1064,8 +1072,8 @@
   }
 
   .travel-header__brand-logo {
-    height: 34px;
-    max-width: 130px;
+    height: 40px;
+    max-width: 155px;
     object-fit: contain;
   }
 
@@ -1099,8 +1107,8 @@
   }
 
   .travel-header__brand-logo {
-    height: 30px;
-    max-width: 110px;
+    height: 36px;
+    max-width: 135px;
   }
 
   .travel-header__circle-btn {

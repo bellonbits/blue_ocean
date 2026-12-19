@@ -105,11 +105,12 @@ export default function Footer() {
 
             {/* Newsletter Input Box */}
             <div className="nature-footer__newsletter">
-              <p className="nature-footer__newsletter-label">
+              <label htmlFor="footer-newsletter-email" className="nature-footer__newsletter-label">
                 {isSomali ? 'Ku biir wargeyska xeebaha' : 'Subscribe to Coastal Updates'}
-              </p>
+              </label>
               <form onSubmit={handleSubscribe} className="nature-footer__newsletter-form">
                 <input
+                  id="footer-newsletter-email"
                   type="email"
                   value={email}
                   onChange={(e) => setEmail(e.target.value)}
@@ -123,11 +124,11 @@ export default function Footer() {
                   className="nature-footer__newsletter-btn"
                   aria-label="Submit newsletter subscription"
                 >
-                  {subscribed ? <CheckCircle2 size={18} /> : (isSomali ? 'Ku biir' : 'Go')}
+                  {subscribed ? <CheckCircle2 size={18} aria-hidden="true" /> : (isSomali ? 'Ku biir' : 'Go')}
                 </button>
               </form>
               {subscribed && (
-                <span className="nature-footer__subscribed-msg">
+                <span className="nature-footer__subscribed-msg" role="status" aria-live="polite">
                   {isSomali ? 'Mahadsanid! Waad ku biirtay.' : 'Thank you for subscribing!'}
                 </span>
               )}

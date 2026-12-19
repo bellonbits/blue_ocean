@@ -164,6 +164,7 @@ export default function Header() {
         setMoreDropdownOpen(false);
         setMoreLocked(false);
         setSearchOpen(false);
+        setMobileOpen(false);
       }
     };
     document.addEventListener('mousedown', handleOutsideClick);
@@ -238,6 +239,7 @@ export default function Header() {
                   <Link
                     to={localizedPath(link.path)}
                     className={`travel-header__nav-link ${isActive(link.path) ? 'travel-header__nav-link--active' : ''}`}
+                    aria-current={isActive(link.path) ? 'page' : undefined}
                   >
                     {isSomali ? link.labelSo : link.labelEn}
                   </Link>
@@ -536,7 +538,11 @@ export default function Header() {
       <div
         id="mobile-travel-drawer"
         className={`travel-mobile-drawer ${mobileOpen ? 'travel-mobile-drawer--open' : ''}`}
+        role="dialog"
+        aria-modal="true"
+        aria-label="Mobile navigation"
         aria-hidden={!mobileOpen}
+        inert={!mobileOpen ? '' : undefined}
       >
         <div className="travel-mobile-drawer__backdrop" onClick={() => setMobileOpen(false)} />
         <div className="travel-mobile-drawer__panel">
@@ -644,12 +650,13 @@ export default function Header() {
             </Link>
           </div>
 
-          <nav className="travel-mobile-drawer__nav">
+          <nav className="travel-mobile-drawer__nav" aria-label="Mobile site navigation">
             {ALL_DRAWER_LINKS.map((link) => (
               <Link
                 key={link.path}
                 to={localizedPath(link.path)}
                 className={`travel-mobile-drawer__link ${isActive(link.path) ? 'travel-mobile-drawer__link--active' : ''}`}
+                aria-current={isActive(link.path) ? 'page' : undefined}
                 onClick={() => setMobileOpen(false)}
               >
                 <span>{isSomali ? link.labelSo : link.labelEn}</span>

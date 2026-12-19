@@ -122,6 +122,9 @@ export default function EnquiryForm({
               placeholder={field.placeholder}
               value={values[field.name]}
               onChange={(e) => handleChange(field.name, e.target.value)}
+              aria-invalid={Boolean(errors[field.name])}
+              aria-describedby={errors[field.name] ? `${formId}-${field.name}-error` : undefined}
+              required={Boolean(field.required)}
             />
           ) : field.type === 'select' ? (
             <select
@@ -129,6 +132,9 @@ export default function EnquiryForm({
               className="enquiry-form__select"
               value={values[field.name]}
               onChange={(e) => handleChange(field.name, e.target.value)}
+              aria-invalid={Boolean(errors[field.name])}
+              aria-describedby={errors[field.name] ? `${formId}-${field.name}-error` : undefined}
+              required={Boolean(field.required)}
             >
               <option value="">{field.placeholder || 'Select an option'}</option>
               {field.options.map((opt) => {
@@ -147,10 +153,17 @@ export default function EnquiryForm({
               placeholder={field.placeholder}
               value={values[field.name]}
               onChange={(e) => handleChange(field.name, e.target.value)}
+              aria-invalid={Boolean(errors[field.name])}
+              aria-describedby={errors[field.name] ? `${formId}-${field.name}-error` : undefined}
+              required={Boolean(field.required)}
             />
           )}
 
-          {errors[field.name] && <span className="enquiry-form__error">{errors[field.name]}</span>}
+          {errors[field.name] && (
+            <span id={`${formId}-${field.name}-error`} className="enquiry-form__error" role="alert">
+              {errors[field.name]}
+            </span>
+          )}
         </div>
       ))}
 

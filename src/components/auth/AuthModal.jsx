@@ -79,7 +79,7 @@ export default function AuthModal() {
   };
 
   return (
-    <div className="auth-overlay" onClick={closeAuthModal} role="dialog" aria-modal="true">
+    <div className="auth-overlay" onClick={closeAuthModal} role="dialog" aria-modal="true" aria-labelledby="auth-modal-title">
       <div
         className="auth-modal"
         onClick={(e) => e.stopPropagation()}
@@ -90,16 +90,16 @@ export default function AuthModal() {
           onClick={closeAuthModal}
           aria-label="Close dialog"
         >
-          <X size={20} />
+          <X size={20} aria-hidden="true" />
         </button>
 
         {/* Modal Header */}
         <div className="auth-modal__header">
           <div className="auth-modal__badge">
-            <Waves size={14} className="auth-modal__badge-icon" />
+            <Waves size={14} className="auth-modal__badge-icon" aria-hidden="true" />
             <span>Somali Heaven Platform</span>
           </div>
-          <h2 className="auth-modal__title">
+          <h2 id="auth-modal-title" className="auth-modal__title">
             {authModalTab === 'login' ? 'Welcome Back' : 'Join Somali Heaven'}
           </h2>
           <p className="auth-modal__subtitle">
@@ -224,6 +224,8 @@ export default function AuthModal() {
                   placeholder="Re-enter your password"
                   value={confirmPassword}
                   onChange={(e) => setConfirmPassword(e.target.value)}
+                  aria-invalid={passwordMismatch}
+                  aria-describedby={passwordMismatch ? 'auth-confirm-password-error' : undefined}
                   required
                 />
                 <button
@@ -232,11 +234,13 @@ export default function AuthModal() {
                   onClick={() => setShowConfirmPassword(!showConfirmPassword)}
                   aria-label={showConfirmPassword ? 'Hide password' : 'Show password'}
                 >
-                  {showConfirmPassword ? <EyeOff size={16} /> : <Eye size={16} />}
+                  {showConfirmPassword ? <EyeOff size={16} aria-hidden="true" /> : <Eye size={16} aria-hidden="true" />}
                 </button>
               </div>
               {passwordMismatch && (
-                <span className="auth-modal__field-error">Passwords do not match</span>
+                <span id="auth-confirm-password-error" className="auth-modal__field-error" role="alert">
+                  Passwords do not match
+                </span>
               )}
             </div>
           )}

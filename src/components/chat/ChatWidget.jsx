@@ -133,8 +133,8 @@ export default function ChatWidget() {
               </div>
             )}
             {error && (
-              <div className="chat-widget__error">
-                <AlertTriangle size={14} />
+              <div className="chat-widget__error" role="alert">
+                <AlertTriangle size={14} aria-hidden="true" />
                 <span>{error}</span>
               </div>
             )}

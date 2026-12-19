@@ -242,15 +242,15 @@ export default function EditorialHero() {
       <div id="quick-booking-bar" className="hero-cinema__booking-bar-wrap">
         <form onSubmit={handleBookingSubmit} className="hero-cinema__booking-bar" aria-label="Quick Trip Planning Bar">
           <div className="hero-cinema__booking-field">
-            <span className="hero-cinema__booking-label">
-              <MapPin size={14} className="hero-cinema__booking-icon" />
+            <label htmlFor="booking-dest" className="hero-cinema__booking-label">
+              <MapPin size={14} className="hero-cinema__booking-icon" aria-hidden="true" />
               <span>{isSomali ? 'Goobta Xeebta' : 'Destination'}</span>
-              </span>
+              </label>
               <select
+                id="booking-dest"
                 value={bookingDest}
                 onChange={(e) => setBookingDest(e.target.value)}
                 className="hero-cinema__booking-select"
-                aria-label="Select destination"
               >
                 <option value="All Destinations">{isSomali ? 'Dhammaan Goobaha (10 Regions)' : 'All 10 Coastal Regions'}</option>
                 <option value="Bajuni Islands">{isSomali ? 'Jasiiradaha Baajuun (Jubaland)' : 'Bajuni Coral Atolls (Jubaland)'}</option>
@@ -265,15 +265,15 @@ export default function EditorialHero() {
             <div className="hero-cinema__booking-divider" />
 
             <div className="hero-cinema__booking-field">
-              <span className="hero-cinema__booking-label">
-                <Compass size={14} className="hero-cinema__booking-icon" />
+              <label htmlFor="booking-exp" className="hero-cinema__booking-label">
+                <Compass size={14} className="hero-cinema__booking-icon" aria-hidden="true" />
                 <span>{isSomali ? 'Khibradda Badda' : 'Activity & Experience'}</span>
-              </span>
+              </label>
               <select
+                id="booking-exp"
                 value={bookingExp}
                 onChange={(e) => setBookingExp(e.target.value)}
                 className="hero-cinema__booking-select"
-                aria-label="Select experience"
               >
                 <option value="All Experiences">{isSomali ? 'Dhammaan Khibradaha' : 'All Ocean Activities'}</option>
                 <option value="Coral Reef Snorkeling">{isSomali ? 'Dabaasha Shacaabka (Snorkeling)' : 'Coral Reef & Lagoon Snorkeling'}</option>
@@ -287,15 +287,15 @@ export default function EditorialHero() {
             <div className="hero-cinema__booking-divider" />
 
             <div className="hero-cinema__booking-field">
-              <span className="hero-cinema__booking-label">
-                <Calendar size={14} className="hero-cinema__booking-icon" />
+              <label htmlFor="booking-season" className="hero-cinema__booking-label">
+                <Calendar size={14} className="hero-cinema__booking-icon" aria-hidden="true" />
                 <span>{isSomali ? 'Xilliga Safarka' : 'Travel Season'}</span>
-              </span>
+              </label>
               <select
+                id="booking-season"
                 value={bookingSeason}
                 onChange={(e) => setBookingSeason(e.target.value)}
                 className="hero-cinema__booking-select"
-                aria-label="Select season"
               >
                 <option value="Peak Season (Nov–Apr)">{isSomali ? 'Nof – Abriil (Biyo Deggan)' : 'November – April (Peak Calm Seas)'}</option>
                 <option value="Monsoon Season (May–Oct)">{isSomali ? 'May – Oktoobar (Hirarka Badda)' : 'May – October (Active Swells)'}</option>
