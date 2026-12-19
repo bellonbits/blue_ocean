@@ -60,7 +60,7 @@ export default function RajaNavbar({ onOpenMenu, onGetStarted }) {
       {/* Brand Logo on the left */}
       <Link to={localizedPath('/')} className="raja-nav__brand" aria-label="Somali Heaven Home">
         <img
-          src="/image copy.png"
+          src="/image copy 2.png"
           alt="Somali Heaven"
           className="raja-nav__brand-img"
         />

@@ -71,7 +71,7 @@ export default function AdminLayout() {
     <div className="admin">
       <aside className="admin__sidebar">
         <div className="admin__brand">
-          <img src="/image copy.png" alt="Somali Heaven" className="admin__brand-logo" />
+          <img src="/image copy 2.png" alt="Somali Heaven" className="admin__brand-logo" />
         </div>
 
         <nav className="admin__nav" aria-label="Dashboard navigation">

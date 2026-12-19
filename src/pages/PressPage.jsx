@@ -4,7 +4,8 @@ import { organization, contactDetails } from '../data/organization';
 import './StaticContentPage.css';
 
 const LOGO_ASSETS = [
-  { label: 'Somali Heaven — Official Logo', file: '/image copy.png', preview: '#000000' },
+  { label: 'Somali Heaven — Official Logo (Transparent)', file: '/image copy 2.png', preview: '#F5FAFC' },
+  { label: 'Somali Heaven — Official Logo (Dark Background)', file: '/image copy.png', preview: '#000000' },
 ];
 
 export default function PressPage() {

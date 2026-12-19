@@ -224,7 +224,7 @@ export default function Header() {
             aria-label="Somali Heaven Home"
           >
             <img
-              src="/image copy.png"
+              src="/image copy 2.png"
               alt="Somali Heaven"
               className="travel-header__brand-logo"
             />
@@ -548,7 +548,7 @@ export default function Header() {
               aria-label="Somali Heaven Home"
             >
               <img
-                src="/image copy.png"
+                src="/image copy 2.png"
                 alt="Somali Heaven"
                 className="travel-header__brand-logo"
               />

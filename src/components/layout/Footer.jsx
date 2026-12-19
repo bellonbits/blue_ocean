@@ -74,7 +74,7 @@ export default function Footer() {
           <div className="nature-footer__col nature-footer__col--brand">
             <Link to={localizedPath('/')} className="nature-footer__logo-link" aria-label="Somali Heaven">
               <img
-                src="/image copy.png"
+                src="/image copy 2.png"
                 alt="Somali Heaven"
                 className="nature-footer__logo-img"
               />
