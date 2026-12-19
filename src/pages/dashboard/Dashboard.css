@@ -40,6 +40,14 @@
   text-decoration: none;
 }
 
+.user-dash__brand-logo {
+  height: 44px;
+  width: auto;
+  max-width: 180px;
+  object-fit: contain;
+  display: block;
+}
+
 .user-dash__brand-mark {
   font-size: 1.3rem;
 }

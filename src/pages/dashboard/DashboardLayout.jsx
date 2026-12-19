@@ -76,9 +76,8 @@ export default function DashboardLayout() {
       {mobileOpen && <div className="user-dash__scrim" onClick={closeMobile} />}
 
       <aside className="user-dash__sidebar">
-        <Link to="/dashboard" className="user-dash__brand" onClick={closeMobile}>
-          <Waves size={20} color="#0ea5e9" />
-          <span>Somali Heaven</span>
+        <Link to="/dashboard" className="user-dash__brand" onClick={closeMobile} aria-label="Somali Heaven Dashboard">
+          <img src="/image copy 2.png" alt="Somali Heaven" className="user-dash__brand-logo" />
         </Link>
 
         <nav className="user-dash__nav" aria-label="Dashboard navigation">
