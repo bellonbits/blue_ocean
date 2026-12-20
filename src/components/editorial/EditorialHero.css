@@ -805,6 +805,8 @@
     left: auto;
     transform: none;
     width: 100%;
+    padding: 0 16px;
+    box-sizing: border-box;
     margin-top: 36px;
   }
 }
