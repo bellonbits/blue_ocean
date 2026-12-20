@@ -55,20 +55,24 @@
 
 .travel-brand-proof__icon {
   color: #008fcb;
+  flex-shrink: 0;
 }
 
 .travel-brand-proof__brand {
   font-weight: 700;
   color: #071b2b;
+  white-space: nowrap;
 }
 
 .travel-brand-proof__star {
   color: #f59e0b;
+  flex-shrink: 0;
 }
 
 .travel-brand-proof__stat {
   font-weight: 500;
-  color: #64748b;
+  color: #475569;
+  white-space: nowrap;
 }
 
 .travel-brand-proof__avatars {
@@ -94,16 +98,17 @@
 }
 
 .travel-brand-proof__avatar-count {
-  width: 26px;
+  min-width: 30px;
   height: 26px;
-  border-radius: 50%;
+  padding: 0 6px;
+  border-radius: 9999px;
   background: #008fcb;
   color: #ffffff;
   border: 2px solid #ffffff;
   display: inline-flex;
   align-items: center;
   justify-content: center;
-  font-size: 9px;
+  font-size: 10px;
   font-weight: 700;
   margin-left: -6px;
 }
@@ -737,7 +742,17 @@
 @media (max-width: 640px) {
   .travel-brand-proof {
     flex-direction: column;
-    gap: 12px;
+    gap: 10px;
+    width: 100%;
+  }
+
+  .travel-brand-proof__badge {
+    font-size: 11.5px;
+    padding: 6px 12px;
+    gap: 6px;
+    flex-wrap: wrap;
+    justify-content: center;
+    max-width: 100%;
   }
 
   .travel-editorial-title {
