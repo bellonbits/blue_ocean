@@ -57,9 +57,9 @@
 }
 
 .nature-footer__logo-img {
-  height: clamp(58px, 6.8vh, 72px);
+  height: clamp(72px, 8.5vh, 96px);
   width: auto;
-  max-width: 260px;
+  max-width: 320px;
   object-fit: contain;
   border-radius: 10px;
 }
