@@ -1,4 +1,4 @@
-import { useState } from 'react';
+import { useState, useEffect } from 'react';
 import { Link, useNavigate } from 'react-router-dom';
 import { motion } from 'framer-motion';
 import {
@@ -105,11 +105,49 @@ export const SOMALI_COASTAL_HERO_SPOTS = [
   },
 ];
 
+const HERO_BG_SLIDES = [
+  {
+    src: '/images/image.webp',
+    mobileSrc: '/images/image-mobile.webp',
+    alt: 'Somalia pristine turquoise lagoon, white sands, and traditional seafaring dhows',
+    altSo: 'Xeebta Soomaaliya ee quruxda badan oo leh doonyo dhaqameed iyo biyo buluug ah',
+  },
+  {
+    src: '/images/img_07.webp',
+    alt: 'Somalia coastal cliffs and turquoise azure waters along Ras Hafun peninsula',
+    altSo: 'Buuraha xeebta Soomaaliya iyo biyaha buluugga ah ee Raas Xaafuun',
+  },
+  {
+    src: '/images/img_04.webp',
+    alt: 'Crystal-clear Indian Ocean coral reefs and vibrant Somali marine coastline',
+    altSo: 'Shacaabka nadiifka ah ee Badweynta Hindiya iyo xeebta Soomaaliya',
+  },
+  {
+    src: '/images/img_11.webp',
+    alt: 'Dramatic coastal gorge meeting open turquoise swells along the Somali coast',
+    altSo: 'Dooxada xeebta iyo hirarka buluugga ah ee Badweynta Hindiya',
+  },
+];
+
 export default function EditorialHero() {
   const { language } = useLanguage();
   const navigate = useNavigate();
   const isSomali = language === 'so';
   const localizedPath = (path) => `/${language}${path === '/' ? '' : path}`;
+
+  const [activeSlide, setActiveSlide] = useState(0);
+
+  useEffect(() => {
+    const prefersReduced =
+      typeof window !== 'undefined' &&
+      window.matchMedia?.('(prefers-reduced-motion: reduce)').matches;
+    if (prefersReduced) return undefined;
+
+    const timer = setInterval(() => {
+      setActiveSlide((prev) => (prev + 1) % HERO_BG_SLIDES.length);
+    }, 5000);
+    return () => clearInterval(timer);
+  }, []);
 
   // Quick Booking / Trip Planning State
   const [bookingDest, setBookingDest] = useState('All Destinations');
@@ -132,31 +170,32 @@ export default function EditorialHero() {
       className="hero-cinema"
       aria-label="Somali Heaven Marine Tourism"
     >
-      {/* 1. IMMERSIVE FULL-BLEED BACKGROUND OCEAN CANVAS (NO WHITE CUTS / NO DIVIDING LINES) */}
+      {/* 1. IMMERSIVE FULL-BLEED BACKGROUND OCEAN SLIDESHOW (5s interval, 4 quality coastal scenes) */}
       <div className="hero-cinema__bg-container">
-        <picture className="hero-cinema__picture">
-          <source
-            media="(max-width: 768px)"
-            srcSet="/images/image-mobile.webp"
-            type="image/webp"
-          />
-          <source
-            srcSet="/images/image.webp"
-            type="image/webp"
-          />
-          <img
-            src="/images/image.webp"
-            alt={
-              isSomali
-                ? 'Xeebta Soomaaliya ee quruxda badan oo leh doonyo dhaqameed iyo biyo buluug ah'
-                : 'Somalia pristine turquoise lagoon, white sands, and traditional seafaring dhows'
-            }
-            className="hero-cinema__bg-img"
-            loading="eager"
-            decoding="async"
-            fetchPriority="high"
-          />
-        </picture>
+        {HERO_BG_SLIDES.map((slide, idx) => (
+          <picture
+            key={slide.src}
+            className={`hero-cinema__picture hero-cinema__bg-slide ${idx === activeSlide ? 'hero-cinema__bg-slide--active' : ''}`}
+            aria-hidden={idx !== activeSlide}
+          >
+            {slide.mobileSrc && (
+              <source
+                media="(max-width: 768px)"
+                srcSet={slide.mobileSrc}
+                type="image/webp"
+              />
+            )}
+            <source srcSet={slide.src} type="image/webp" />
+            <img
+              src={slide.src}
+              alt={isSomali ? slide.altSo : slide.alt}
+              className="hero-cinema__bg-img"
+              loading={idx === 0 ? 'eager' : 'lazy'}
+              decoding="async"
+              fetchPriority={idx === 0 ? 'high' : 'auto'}
+            />
+          </picture>
+        ))}
 
         {/* Sophisticated Luxury Multi-Stop Vignette Gradients for 100% Text Clarity */}
         <div className="hero-cinema__overlay-scrim" />
